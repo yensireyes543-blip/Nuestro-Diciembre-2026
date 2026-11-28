@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+:root {
+    --crema: #fbf6ed;
+    --beige: #eadcc8;
+    --vino: #762d3c;
+    --vino-oscuro: #4c1e2a;
+    --dorado: #b89559;
+    --verde: #405b46;
+    --texto: #493b35;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    color: var(--texto);
+    background:
+        radial-gradient(circle at 15% 20%, #fffdf7 0%, transparent 35%),
+        radial-gradient(circle at 85% 80%, #e8d8c4 0%, transparent 35%),
+        var(--crema);
+    overflow-x: hidden;
+}
+
+main {
+    width: 100%;
+    min-height: 100vh;
+    padding: 50px 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#bienvenida {
+    width: 100%;
+    max-width: 950px;
+    min-height: 520px;
+    padding: 75px 60px;
+    text-align: center;
+    background: rgba(255, 253, 248, 0.88);
+    border: 1px solid var(--dorado);
+    outline: 1px solid rgba(184, 149, 89, 0.25);
+    outline-offset: 9px;
+    box-shadow: 0 20px 60px rgba(76, 30, 42, 0.12);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+#bienvenida h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 64px;
+    font-weight: 600;
+    color: var(--vino-oscuro);
+}
+
+#bienvenida p {
+    font-size: 16px;
+    letter-spacing: 2px;
+    color: #806d5b;
+}
+
+button {
+    border: none;
+    border-radius: 3px;
+    padding: 16px 32px;
+    background: var(--vino);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: var(--vino-oscuro);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(76, 30, 42, 0.2);
+}
+
+#calendario {
+    width: 100%;
+    max-width: 1050px;
+    text-align: center;
+}
+
+#calendario h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    color: var(--vino-oscuro);
+    margin-bottom: 35px;
+}
+
+#dias {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 18px;
+}
+
+.dia {
+    min-height: 115px;
+    border: 1px solid var(--dorado);
+    background: rgba(255, 253, 248, 0.9);
+    color: var(--vino);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.dia:hover {
+    background: var(--vino);
+    color: white;
+    transform: translateY(-4px);
+}
+
+.dia.bloqueado {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 700px) {
+    #bienvenida {
+        padding: 45px 20px;
+    }
+
+    #bienvenida h1 {
+        font-size: 42px;
+    }
+
+    #dias {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
