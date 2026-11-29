@@ -816,3 +816,144 @@ V
         font-size: 21px;
     }
 }
+/* LIBRITO DEL DIA 11 */
+.sobre-interactivo[open] {
+    width: 100%;
+}
+
+.sobre-interactivo[open] > summary {
+    display: none;
+}
+
+.librito-carta {
+    width: 100%;
+    max-width: 650px;
+    min-height: 430px;
+    margin: 0 auto;
+    padding: 22px;
+    box-sizing: border-box;
+    background: linear-gradient(145deg, #fffaf0, #f3e5d5);
+    border: 2px solid #d4b477;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(65, 30, 35, 0.2);
+    position: relative;
+    overflow: hidden;
+    animation: aparecerLibro 0.7s ease;
+}
+
+.pagina-librito {
+    display: none;
+    min-height: 380px;
+    box-sizing: border-box;
+    padding: 22px 18px;
+    color: #59343a;
+    text-align: center;
+    animation: pasarPagina 0.45s ease;
+}
+
+.pagina-librito.activa {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.pagina-librito h2 {
+    color: #873f4c;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.pagina-librito p {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.65;
+    margin: 9px 0;
+}
+
+.navegacion-carta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.navegacion-carta button,
+.pagina-librito button {
+    background: #783d49;
+    color: #fff8ec;
+    border: 1px solid #d4b477;
+    border-radius: 25px;
+    padding: 11px 20px;
+    font-size: 14px;
+    cursor: pointer;
+    font-family: Georgia, serif;
+}
+
+.navegacion-carta button:hover,
+.pagina-librito button:hover {
+    background: #9a5963;
+}
+
+.numero-pagina {
+    color: #9a7650;
+    font-size: 13px;
+    font-style: italic;
+}
+
+.final-librito {
+    color: #9a5963;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    margin: 18px 0;
+}
+
+@keyframes aparecerLibro {
+    from {
+        opacity: 0;
+        transform: scale(0.92) translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+@keyframes pasarPagina {
+    from {
+        opacity: 0;
+        transform: translateX(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .librito-carta {
+        padding: 12px;
+        min-height: 400px;
+    }
+
+    .pagina-librito {
+        padding: 15px 8px;
+        min-height: 350px;
+    }
+
+    .pagina-librito h2 {
+        font-size: 21px;
+    }
+
+    .pagina-librito p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .navegacion-carta button,
+    .pagina-librito button {
+        padding: 10px 13px;
+        font-size: 12px;
+    }
+}
