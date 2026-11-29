@@ -35,10 +35,8 @@ function crearCalendario() {
 
         const fechaApertura = new Date(2026, 11, numero);
         const hoy = new Date(anio, mes - 1, dia);
-
-        const desbloqueado =
-            hoy >= fechaApertura;
-
+const desbloqueado = true;
+     
         boton.textContent = desbloqueado
             ? numero
             : "🔒 " + numero;
