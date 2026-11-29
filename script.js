@@ -114,3 +114,33 @@ function crearCalendario() {
 }
 
 crearCalendario();
+// ANIMACIÓN PERMANENTE DE NIEVE Y CORAZONES
+
+const capaAnimacion = document.createElement("div");
+capaAnimacion.id = "capaAnimacion";
+capaAnimacion.setAttribute("aria-hidden", "true");
+
+document.body.appendChild(capaAnimacion);
+
+for (let i = 0; i < 30; i++) {
+
+    const particula = document.createElement("span");
+
+    particula.classList.add("particula");
+
+    // Combinar copitos y corazoncitos
+    particula.textContent = i % 4 === 0 ? "♥" : "❄";
+
+    if (i % 4 === 0) {
+        particula.classList.add("corazon");
+    } else {
+        particula.classList.add("copito");
+    }
+
+    particula.style.left = Math.random() * 100 + "vw";
+    particula.style.animationDuration = (7 + Math.random() * 10) + "s";
+    particula.style.animationDelay = (-Math.random() * 15) + "s";
+    particula.style.fontSize = (10 + Math.random() * 13) + "px";
+
+    capaAnimacion.appendChild(particula);
+}
