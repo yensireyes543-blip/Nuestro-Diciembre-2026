@@ -1565,3 +1565,191 @@ V
         max-height: 280px;
     }
 }
+/* DÍA 19 - RETO DE PREGUNTAS NAVIDEÑO */
+
+.reto-navideno19 {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 20px 12px;
+    box-sizing: border-box;
+    background: #fffaf2;
+    border: 2px solid #dfcba9;
+    border-radius: 20px;
+    color: #392b2b;
+    font-family: Georgia, serif;
+    overflow: hidden;
+    position: relative;
+}
+
+.decoracion-reto19 {
+    text-align: center;
+    padding: 10px 5px 22px;
+}
+
+.decoracion-reto19 > span {
+    color: #b58b42;
+    font-size: 20px;
+}
+
+.etiqueta-reto19 {
+    color: #557451;
+    letter-spacing: 3px;
+    font-size: 10px;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.decoracion-reto19 h2 {
+    color: #843747;
+    font-family: Georgia, serif;
+    font-size: clamp(27px, 6vw, 39px);
+    margin: 8px 0;
+}
+
+.subtitulo-reto19 {
+    color: #6c4b45;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 10px auto 0;
+}
+
+.subtitulo-reto19 span {
+    color: #a83c50;
+    font-size: 20px;
+}
+
+.lista-preguntas19 {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.pregunta19 {
+    min-height: 85px;
+    padding: 12px 10px;
+    border: 1px dashed rgba(100, 65, 65, .35);
+    border-radius: 17px;
+    display: grid;
+    grid-template-columns: 45px 1fr 65px;
+    align-items: center;
+    gap: 10px;
+    box-sizing: border-box;
+}
+
+.pregunta19 p {
+    font-family: Georgia, serif;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0;
+    color: #352b2b;
+}
+
+.numero19 {
+    width: 39px;
+    height: 39px;
+    border-radius: 50%;
+    background: #fffaf0;
+    border: 2px solid currentColor;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.pregunta19 svg {
+    width: 100%;
+    max-width: 65px;
+    height: 58px;
+    justify-self: center;
+}
+
+.pregunta19.rosa {
+    background: #f8e1e4;
+    color: #a8465d;
+}
+
+.pregunta19.dorado {
+    background: #f8ebd2;
+    color: #a77b30;
+}
+
+.pregunta19.lila {
+    background: #eee4f1;
+    color: #86618f;
+}
+
+.pregunta19.verde {
+    background: #e5eddf;
+    color: #557a54;
+}
+
+.pregunta19.azul {
+    background: #e3eaf0;
+    color: #54758d;
+}
+
+.pregunta19.vino {
+    background: #f1dfe0;
+    color: #873e4c;
+}
+
+.cierre-reto19 {
+    margin-top: 20px;
+    padding: 15px 12px;
+    background: #f2dfe0;
+    border: 1px dashed #a84c5b;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    text-align: center;
+}
+
+.cierre-reto19 p {
+    color: #713b46;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.cierre-reto19 span {
+    color: #a77b30;
+}
+
+.adorno-inferior19 {
+    text-align: center;
+    color: #a77b30;
+    letter-spacing: 7px;
+    margin-top: 16px;
+}
+
+@media (max-width: 480px) {
+    .reto-navideno19 {
+        padding: 14px 8px;
+    }
+
+    .pregunta19 {
+        grid-template-columns: 36px 1fr 48px;
+        gap: 7px;
+        padding: 10px 7px;
+        min-height: 80px;
+    }
+
+    .numero19 {
+        width: 33px;
+        height: 33px;
+        font-size: 17px;
+    }
+
+    .pregunta19 p {
+        font-size: 12px;
+    }
+
+    .pregunta19 svg {
+        max-width: 48px;
+        height: 48px;
+    }
+}
