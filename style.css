@@ -659,3 +659,160 @@ V
         font-size: 20px;
     }
 }
+/* ===== DIA 11: SOBRE Y CARTA INTERACTIVA ===== */
+
+.sobre-dia11 {
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.sobre-interactivo {
+    width: 100%;
+}
+
+.sobre-interactivo summary {
+    list-style: none;
+    cursor: pointer;
+    outline: none;
+}
+
+.sobre-interactivo summary::-webkit-details-marker {
+    display: none;
+}
+
+.sobre-cerrado {
+    position: relative;
+    width: 270px;
+    height: 175px;
+    margin: 45px auto 15px;
+    background: #a34c6a;
+    border-radius: 8px;
+    box-shadow: 0 12px 25px rgba(80, 35, 50, 0.2);
+    overflow: hidden;
+}
+
+.sobre-cerrado::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(140deg, #c87891, #93415f);
+    clip-path: polygon(0 0, 100% 0, 50% 65%);
+}
+
+.sobre-cerrado::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: #b45e79;
+    clip-path: polygon(0 100%, 50% 43%, 100% 100%);
+}
+
+.sobre-solapa {
+    position: absolute;
+    inset: 0;
+    background: #d18ba0;
+    clip-path: polygon(0 0, 50% 60%, 100% 0);
+    transform-origin: top;
+    transition: transform 0.8s ease;
+    z-index: 3;
+}
+
+.sello-corazon {
+    position: absolute;
+    z-index: 4;
+    top: 65px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fff1e9;
+    font-size: 32px;
+    text-shadow: 0 2px 5px #73364d;
+}
+
+.instruccion-sobre {
+    color: #a34c6a;
+    font-size: 15px;
+    margin: 20px 0 35px;
+    font-style: italic;
+}
+
+.sobre-interactivo[open] .sobre-solapa {
+    transform: rotateX(180deg);
+}
+
+.sobre-interactivo[open] .sello-corazon {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.hoja-carta {
+    position: relative;
+    max-width: 560px;
+    margin: 35px auto 15px;
+    padding: 35px 30px;
+    background: #fffaf0;
+    border: 1px solid #e6d4b5;
+    border-radius: 5px;
+    box-shadow: 0 8px 25px rgba(70, 45, 35, 0.14);
+    color: #654653;
+    text-align: left;
+    line-height: 1.9;
+    animation: cartaSale 1.2s ease both;
+}
+
+.hoja-carta h2 {
+    color: #93415f;
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin: 12px 0 25px;
+}
+
+.hoja-carta p {
+    margin: 0 0 19px;
+    font-size: 15px;
+}
+
+.decoracion-carta {
+    text-align: center;
+    color: #b58b55;
+    font-size: 25px;
+}
+
+.final-carta {
+    text-align: center;
+    color: #a34c6a;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 18px;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #e8d4c0;
+}
+
+@keyframes cartaSale {
+    from {
+        opacity: 0;
+        transform: translateY(45px) scale(0.92);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@media (max-width: 600px) {
+    .sobre-cerrado {
+        width: 230px;
+        height: 150px;
+    }
+
+    .hoja-carta {
+        padding: 25px 19px;
+    }
+
+    .hoja-carta h2 {
+        font-size: 21px;
+    }
+}
