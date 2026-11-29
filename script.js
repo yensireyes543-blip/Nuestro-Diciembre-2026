@@ -422,6 +422,49 @@ Te quiero.`
         </div>
     `
 },
+    13: {
+    titulo: "Rompecabezas de nuestra foto 🧩❤️",
+
+    html: `
+        <div class="reto-rompecabezas">
+
+            <div class="piezas-decorativas">🧩 ♡ 🧩</div>
+
+            <h2>¡Hoy te toca jugar, Mailob!</h2>
+
+            <p>Hola mi amor, hoy te toca jugar.</p>
+
+            <p>Te dejé nuestra foto partida en 24 piecitas y toda desordenada.</p>
+
+            <div class="instruccion-rompecabezas">
+                <span>♥ TU RETO DE HOY ♥</span>
+                <p>Arma nuestra fotografía y descubre la sorpresa.</p>
+            </div>
+
+            <a
+                href="https://www.jigsawplanet.com/?rc=play&pid=179d23103653"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="boton-rompecabezas"
+            >
+                🧩 Armar nuestro rompecabezas
+            </a>
+
+            <p>Cuando la armes, me mandas captura para ver si la armaste bien.</p>
+
+            <div class="mensaje-rompecabezas">
+                ¿Ves? Así encajamos tú y yo.
+
+                <p>Al principio todo revuelto, pero cuando nos juntamos, todo tiene sentido.</p>
+            </div>
+
+            <div class="firma-rompecabezas">
+                Eres mi pieza favorita, Mailob. Te amo. ❤️
+            </div>
+
+        </div>
+    `
+},
 };
 
 // ABRIR CALENDARIO
