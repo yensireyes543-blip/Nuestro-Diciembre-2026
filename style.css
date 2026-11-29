@@ -1753,3 +1753,144 @@ V
         height: 48px;
     }
 }
+/* DÍA 20 - CUPÓN RASPA Y DESCUBRE */
+
+.dia20-cupon {
+    max-width: 760px;
+    margin: auto;
+    padding: 18px 10px;
+    text-align: center;
+    background: #fff8ef;
+    border: 2px solid #c6a16c;
+    border-radius: 20px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.encabezado-cupon20 {
+    color: #7d2637;
+    padding: 10px;
+}
+
+.encabezado-cupon20 span {
+    color: #b28a45;
+    font-size: 23px;
+}
+
+.encabezado-cupon20 p {
+    font-size: 14px;
+    margin: 8px;
+}
+
+.encabezado-cupon20 h2 {
+    color: #8b293c;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    margin: 12px 0;
+}
+
+.marco-cupon20 {
+    position: relative;
+    background: #f1d5c2;
+    border: 5px double #8b293c;
+    padding: 25px 12px;
+    margin: 12px auto;
+    max-width: 580px;
+    min-height: 290px;
+    box-sizing: border-box;
+    box-shadow: 0 5px 15px rgba(70, 20, 25, .18);
+}
+
+.decoracion-cupon20 {
+    font-size: 42px;
+    margin-top: -12px;
+}
+
+.contenido-cupon20 {
+    color: #40141c;
+    padding: 10px 5px;
+}
+
+.mini-corazones {
+    color: #9b263c;
+    font-size: 21px;
+}
+
+.texto-cupon20 {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 19px;
+    margin: 10px 0;
+}
+
+.contenido-cupon20 h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(25px, 6vw, 37px);
+    color: #8d2338;
+    margin: 12px 0;
+}
+
+.fecha-cupon20 {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px;
+    background: #781e30;
+    color: #f8e4d0;
+    border: 2px solid #c39b63;
+    font-family: Georgia, serif;
+    font-size: 15px;
+}
+
+.raspadito-contenedor20 {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+}
+
+#raspaCanvas20 {
+    display: block;
+    width: 100%;
+    height: 100%;
+    cursor: crosshair;
+    border-radius: 2px;
+    touch-action: none;
+    transition: opacity .7s ease;
+}
+
+.boton-raspar20 {
+    background: #84283b;
+    color: #fff4e9;
+    border: 2px solid #c49b62;
+    border-radius: 30px;
+    padding: 13px 22px;
+    font-size: 15px;
+    cursor: pointer;
+    margin: 12px auto;
+}
+
+.boton-raspar20:hover {
+    background: #a53b4d;
+}
+
+.instruccion-raspa20 {
+    color: #74404a;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.pie-cupon20 {
+    color: #a77d42;
+    letter-spacing: 6px;
+    margin-top: 15px;
+}
+
+@media (max-width: 480px) {
+    .marco-cupon20 {
+        min-height: 270px;
+        padding: 18px 8px;
+    }
+
+    .fecha-cupon20 {
+        font-size: 12px;
+    }
+}
