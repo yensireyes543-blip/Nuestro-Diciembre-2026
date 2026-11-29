@@ -376,3 +376,85 @@ button:hover {
     gap: 5px;
     padding: 12px;
 }
+/* VENTANA DE LAS SORPRESAS */
+
+.ventana-sorpresa {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: rgba(45, 25, 29, 0.78);
+    overflow-y: auto;
+}
+
+.contenido-sorpresa {
+    position: relative;
+    width: 100%;
+    max-width: 750px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 55px 65px;
+    text-align: center;
+    background: #faf5ec;
+    border: 2px solid var(--dorado);
+    outline: 1px solid rgba(184,149,89,0.5);
+    outline-offset: -9px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+.cerrar-sorpresa {
+    position: absolute;
+    top: 18px;
+    right: 20px;
+    padding: 8px 13px;
+    background: var(--vino);
+    color: white;
+    font-size: 16px;
+}
+
+.numero-sorpresa {
+    color: var(--dorado);
+    font-size: 13px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.contenido-sorpresa h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    color: var(--vino-oscuro);
+    margin-bottom: 15px;
+}
+
+.texto-sorpresa {
+    color: var(--texto);
+    font-size: 14px;
+    line-height: 2;
+    text-align: left;
+    white-space: pre-line;
+}
+
+.firma-sorpresa {
+    margin-top: 30px;
+    color: var(--dorado);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-style: italic;
+}
+
+@media (max-width: 600px) {
+    .contenido-sorpresa {
+        padding: 50px 25px;
+    }
+
+    .contenido-sorpresa h2 {
+        font-size: 30px;
+    }
+
+    .texto-sorpresa {
+        font-size: 13px;
+    }
+}
