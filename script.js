@@ -464,6 +464,48 @@ Te quiero.`
         </div>
     `
 },
+    14: {
+    titulo: "Fotografía especial 📸🤎",
+
+    html: `
+        <div class="foto-especial">
+
+            <div class="marco-foto-especial">
+                <span class="detalle-foto">♡</span>
+                <img
+                    src="ft%20espcl.jpeg"
+                    alt="Nuestro recuerdo en la hamaca"
+                >
+                <span class="pie-foto">Un ratito contigo ♥</span>
+            </div>
+
+            <div class="texto-foto-especial">
+                <h2>Mis ratitos favoritos</h2>
+
+                <p>Mira esta foto, Mailob.</p>
+
+                <p>Me encanta cuando vienes a visitarme y nos sentamos en la hamaca a platicar.</p>
+
+                <p>Nos sentamos y hablamos por horas, hablamos de todo y de nada, de cosas serias, de cosas tontas, de nuestros planes, de lo que nos pasó en el día, de todo.</p>
+
+                <p>Y a veces ni sentimos cuando pasó el tiempo y ya es hora de que te vayas, y yo me quedo con ganas de que te quedes un ratito más.</p>
+
+                <p>Me encantan esos ratitos porque no necesitamos hacer nada grande para estar bien. Solo estar ahí, cerquita, platicando, riéndonos, ya me hace sentir feliz y en paz.</p>
+
+                <p>Esta foto es de uno de esos ratitos, y por eso es de mis favoritas. Porque así te ves cuando estás tranquilo conmigo, con esa sonrisita que tanto me gusta.</p>
+
+                <p>Gracias por venir, por quedarte un ratito más siempre que puedes, por hacer que hasta lo más simple se sienta bonito contigo.</p>
+
+                <p>Te quiero muchísimo, mi amor. Siempre vas a ser mi ratito favorito.</p>
+
+                <div class="firma-foto-especial">
+                    Con cariño, para ti. ♥
+                </div>
+            </div>
+
+        </div>
+    `
+},
 };
 
 // ABRIR CALENDARIO
