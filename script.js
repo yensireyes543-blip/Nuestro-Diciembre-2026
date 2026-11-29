@@ -792,6 +792,48 @@ Te quiero.`
         </div>
     `
 },
+    20: {
+    titulo: "Un cupón especial para ti 🎟️",
+    html: `
+        <div class="dia20-cupon">
+
+            <div class="encabezado-cupon20">
+                <span>❄ ✦ 🎄 ✦ ❄</span>
+                <p>DÍA 20</p>
+                <h2>UN CUPÓN ESPECIAL</h2>
+                <p>Rasca tu cupón para descubrir la sorpresa</p>
+            </div>
+
+            <div class="marco-cupon20">
+                <div class="decoracion-cupon20">🎀</div>
+
+                <div class="contenido-cupon20">
+                    <span class="mini-corazones">♡ ♥ ♡</span>
+                    <p class="texto-cupon20">Cupón válido para</p>
+                    <h2>reclamar una foto</h2>
+                    <p class="texto-cupon20">como tú quieras 😉🔥</p>
+                    <div class="fecha-cupon20">
+                        ♥ Válido solo 20/12/2026 ♥
+                    </div>
+                </div>
+
+                <div class="raspadito-contenedor20">
+                    <canvas id="raspaCanvas20"></canvas>
+                </div>
+            </div>
+
+            <button class="boton-raspar20" onclick="iniciarRaspa20()">
+                ✨ Preparar mi sorpresa
+            </button>
+
+            <p class="instruccion-raspa20" id="instruccionRaspa20">
+                Presiona el botón y después rasca con el mouse para descubrir tu regalo ♥
+            </p>
+
+            <div class="pie-cupon20">✧ 🎄 ✧ ❄ ✧</div>
+        </div>
+    `
+},
 };
 
 // ABRIR CALENDARIO
@@ -941,5 +983,95 @@ function actualizarFotoAlbum18() {
     if (foto && contador) {
         foto.src = fotoActualAlbum18 + ".jpeg";
         contador.textContent = fotoActualAlbum18 + " / 14";
+    }
+}
+let raspaIniciado20 = false;
+let raspaDescubierto20 = false;
+
+function iniciarRaspa20() {
+    const canvas = document.getElementById("raspaCanvas20");
+    const boton = document.querySelector(".boton-raspar20");
+    const instruccion = document.getElementById("instruccionRaspa20");
+
+    if (!canvas || raspaIniciado20) return;
+
+    const rect = canvas.getBoundingClientRect();
+
+    canvas.width = rect.width;
+    canvas.height = rect.height;
+
+    const ctx = canvas.getContext("2d");
+
+    const degradado = ctx.createLinearGradient(0, 0, rect.width, rect.height);
+    degradado.addColorStop(0, "#b8b8b8");
+    degradado.addColorStop(0.5, "#eeeeee");
+    degradado.addColorStop(1, "#999999");
+
+    ctx.fillStyle = degradado;
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+    ctx.fillStyle = "#555555";
+    ctx.font = "bold 19px Georgia";
+    ctx.textAlign = "center";
+    ctx.fillText("RASCA AQUÍ", canvas.width / 2, canvas.height / 2 - 5);
+
+    ctx.font = "13px Georgia";
+    ctx.fillText("✦ Tu sorpresa está escondida ✦", canvas.width / 2, canvas.height / 2 + 22);
+
+    raspaIniciado20 = true;
+    boton.style.display = "none";
+    instruccion.textContent = "¡Sigue rascando para descubrir tu cupón! ♥";
+
+    let raspando = false;
+
+    function raspar(e) {
+        if (!raspando || raspaDescubierto20) return;
+
+        const r = canvas.getBoundingClientRect();
+        const x = (e.clientX - r.left) * (canvas.width / r.width);
+        const y = (e.clientY - r.top) * (canvas.height / r.height);
+
+        ctx.globalCompositeOperation = "destination-out";
+        ctx.beginPath();
+        ctx.arc(x, y, 23, 0, Math.PI * 2);
+        ctx.fill();
+
+        comprobarRaspa20(ctx, canvas, instruccion);
+    }
+
+    canvas.addEventListener("pointerdown", (e) => {
+        raspando = true;
+        canvas.setPointerCapture(e.pointerId);
+        raspar(e);
+    });
+
+    canvas.addEventListener("pointermove", raspar);
+
+    canvas.addEventListener("pointerup", () => {
+        raspando = false;
+    });
+
+    canvas.addEventListener("pointercancel", () => {
+        raspando = false;
+    });
+}
+
+function comprobarRaspa20(ctx, canvas, instruccion) {
+    if (raspaDescubierto20) return;
+
+    const datos = ctx.getImageData(0, 0, canvas.width, canvas.height).data;
+    let transparentes = 0;
+
+    for (let i = 3; i < datos.length; i += 4) {
+        if (datos[i] < 100) transparentes++;
+    }
+
+    const porcentaje = transparentes / (canvas.width * canvas.height);
+
+    if (porcentaje > 0.50) {
+        raspaDescubierto20 = true;
+        canvas.style.opacity = "0";
+        canvas.style.pointerEvents = "none";
+        instruccion.textContent = "¡SORPRESA DESCUBIERTA! ❤️🎄";
     }
 }
