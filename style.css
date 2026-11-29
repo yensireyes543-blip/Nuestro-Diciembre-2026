@@ -1763,7 +1763,6 @@ V
     background: #fff8ef;
     border: 2px solid #c6a16c;
     border-radius: 20px;
-    overflow: hidden;
     box-sizing: border-box;
 }
 
@@ -1772,14 +1771,15 @@ V
     padding: 10px;
 }
 
-.encabezado-cupon20 span {
-    color: #b28a45;
-    font-size: 23px;
-}
-
 .encabezado-cupon20 p {
     font-size: 14px;
-    margin: 8px;
+    margin: 9px;
+}
+
+.encabezado-cupon20 .numero-dia20 {
+    color: #a77b38;
+    letter-spacing: 4px;
+    font-weight: bold;
 }
 
 .encabezado-cupon20 h2 {
@@ -1791,69 +1791,84 @@ V
 
 .marco-cupon20 {
     position: relative;
+    width: 100%;
+    max-width: 580px;
+    min-height: 300px;
+    margin: 15px auto;
+    padding: 22px 12px;
+    box-sizing: border-box;
     background: #f1d5c2;
     border: 5px double #8b293c;
-    padding: 25px 12px;
-    margin: 12px auto;
-    max-width: 580px;
-    min-height: 290px;
-    box-sizing: border-box;
-    box-shadow: 0 5px 15px rgba(70, 20, 25, .18);
-}
-
-.decoracion-cupon20 {
-    font-size: 42px;
-    margin-top: -12px;
+    box-shadow: 0 5px 15px rgba(70,20,25,.18);
+    overflow: hidden;
 }
 
 .contenido-cupon20 {
+    min-height: 250px;
+    box-sizing: border-box;
+    padding: 18px 8px;
+    background: #f8eadd;
+    border: 2px dashed #a47b4d;
     color: #40141c;
-    padding: 10px 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
 
-.mini-corazones {
-    color: #9b263c;
-    font-size: 21px;
+.decoracion-cupon20 {
+    position: relative;
+    z-index: 1;
+    font-size: 38px;
+    height: 42px;
+}
+
+.adorno-superior20,
+.adorno-inferior-cupon20 {
+    color: #a77b38;
+    font-size: 22px;
 }
 
 .texto-cupon20 {
     font-family: Georgia, serif;
     font-style: italic;
-    font-size: 19px;
+    font-size: 17px;
     margin: 10px 0;
 }
 
 .contenido-cupon20 h2 {
     font-family: Georgia, serif;
-    font-size: clamp(25px, 6vw, 37px);
+    font-size: clamp(23px, 5vw, 34px);
     color: #8d2338;
     margin: 12px 0;
 }
 
+.linea-cupon20 {
+    color: #a77b38;
+    margin: 8px 0;
+}
+
 .fecha-cupon20 {
-    display: inline-block;
-    margin-top: 15px;
-    padding: 12px;
-    background: #781e30;
-    color: #f8e4d0;
-    border: 2px solid #c39b63;
-    font-family: Georgia, serif;
+    color: #71323b;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 8px 0;
+}
+
+.fecha-cupon20 strong {
+    color: #8b293c;
     font-size: 15px;
 }
 
-.raspadito-contenedor20 {
+#raspaCanvas20 {
     position: absolute;
     inset: 0;
-    z-index: 5;
-}
-
-#raspaCanvas20 {
     display: block;
     width: 100%;
     height: 100%;
     cursor: crosshair;
-    border-radius: 2px;
     touch-action: none;
+    z-index: 5;
     transition: opacity .7s ease;
 }
 
@@ -1880,17 +1895,17 @@ V
 
 .pie-cupon20 {
     color: #a77d42;
-    letter-spacing: 6px;
+    letter-spacing: 5px;
     margin-top: 15px;
 }
 
 @media (max-width: 480px) {
     .marco-cupon20 {
-        min-height: 270px;
-        padding: 18px 8px;
+        min-height: 300px;
+        padding: 15px 8px;
     }
 
-    .fecha-cupon20 {
-        font-size: 12px;
+    .contenido-cupon20 {
+        min-height: 260px;
     }
 }
