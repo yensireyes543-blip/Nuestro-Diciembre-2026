@@ -463,3 +463,59 @@ button:hover {
         font-size: 13px;
     }
 }
+V
+/* NIEVE Y CORAZONES EN MOVIMIENTO */
+
+#capaAnimacion {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 999;
+}
+
+.particula {
+    position: absolute;
+    top: -30px;
+    display: block;
+    animation-name: caerNieve;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    user-select: none;
+}
+
+.copito {
+    color: #ffffff;
+    text-shadow: 0 0 5px #b9c9d4;
+    opacity: 0.85;
+}
+
+.corazon {
+    color: #b76b7b;
+    text-shadow: 0 0 5px #e8b9c2;
+    opacity: 0.75;
+}
+
+@keyframes caerNieve {
+    0% {
+        transform: translate3d(0, -5vh, 0) rotate(0deg);
+    }
+
+    25% {
+        transform: translate3d(25px, 25vh, 0) rotate(90deg);
+    }
+
+    50% {
+        transform: translate3d(-20px, 50vh, 0) rotate(180deg);
+    }
+
+    75% {
+        transform: translate3d(20px, 75vh, 0) rotate(270deg);
+    }
+
+    100% {
+        transform: translate3d(-10px, 110vh, 0) rotate(360deg);
+    }
+}
