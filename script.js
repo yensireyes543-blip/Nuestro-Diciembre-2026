@@ -506,6 +506,126 @@ Te quiero.`
         </div>
     `
 },
+    15: {
+    titulo: "Un sueño: viajar juntos y conocer lugares nuevos ✈️",
+    html: `
+        <div class="postal-viajes">
+            <div class="sello-viajes">✈ VIAJE DE DOS ✈</div>
+
+            <div class="decoracion-viajes">🌎 ✧ 🧳 ✧ 🌎</div>
+
+            <h2>Mi compañero de aventuras</h2>
+
+            <p>¿Sabes cuál es uno de mis sueños más bonitos, Mailob?</p>
+
+            <p>Viajar contigo. Conocer lugares nuevos contigo.</p>
+
+            <p>No importa si es lejos o cerquita, si es a la playa, a un pueblo, a una ciudad que nunca hemos visto, o solo a un lugar donde nunca hemos estado.</p>
+
+            <p>Yo solo quiero que sea contigo.</p>
+
+            <p>Quiero que nos perdamos juntos, que nos tomemos mil fotos, que probemos comida nueva, que nos riamos porque no sabemos dónde estamos, que nos cansemos de caminar y al final digamos "qué bonito estuvo".</p>
+
+            <p>Quiero conocer el mundo contigo, poquito a poquito.</p>
+
+            <p>Y que cada viaje sea un recuerdo nuevo de nosotros.</p>
+
+            <p>Ojalá un día lo cumplamos, mi amor. Yo ya me imagino todos esos viajes a tu lado.</p>
+
+            <div class="firma-viajes">
+                Te quiero, mi compañero de viajes. ♥
+            </div>
+        </div>
+    `
+},
+
+16: {
+    titulo: "Carta de agradecimiento 🤎",
+    html: `
+        <div class="carta-agradecimiento">
+            <div class="encabezado-carta">UNA CARTA PARA TI</div>
+
+            <div class="adorno-carta">✧ ♡ ✧</div>
+
+            <h2>Gracias por tanto, Mailob</h2>
+
+            <p>Hoy solo quiero decirte gracias, Mailob. Gracias de verdad, desde mi corazón.</p>
+
+            <p>Gracias por estar. Por quedarte. Por no irte cuando las cosas se pusieron difíciles.</p>
+
+            <p>Gracias por escucharme, por escucharme de verdad, no solo por escuchar. Por dejar que te cuente todo lo bueno y lo malo, sin juzgarme, sin asustarte, sin irte.</p>
+
+            <p>Gracias por tu paciencia. Porque a veces yo soy un montón, con mis emociones, con mis días buenos y mis días malos, y tú siempre estás ahí, con calma, con cariño, diciéndome que todo va a estar bien.</p>
+
+            <p>Gracias por la forma tan bonita en la que me tratas. Por tratarme como si fuera lo más importante. Por hacerme sentir querida, amada, consentida, única. Por hacerme sentir que soy suficiente.</p>
+
+            <p>Gracias por ser mi amigo primero. Porque antes de ser tu novia, fui tu amiga, y esa amistad es lo que más amo de nosotros. Gracias por esa chepia en noveno que nos hizo mejores amigos, ¿quién iba a decir que una tarea nos iba a unir para siempre?</p>
+
+            <p>Gracias por cada mensaje, cada llamada, cada visita. Gracias por venir a verme, por sentarte conmigo en la hamaca a platicar por horas, de todo y de nada, hasta que ni sentimos que pasó el tiempo.</p>
+
+            <p>Gracias por cada abrazo, cada beso y cada ratito juntos. Por ese primer beso que me robaste y que yo también quería tanto darte.</p>
+
+            <p>Gracias por llegar a mi vida en uno de mis peores momentos y quedarte a sanar en mí cosas que tú no rompiste. Gracias por curar en mí cosas que tú no lastimaste. Gracias por no tener por qué quedarte y aun así quedarte.</p>
+
+            <p>Gracias por hacerme reír incluso cuando no tengo ganas. Gracias por hacerme sentir en paz. Gracias por enseñarme que el amor también puede ser tranquilo, bonito y seguro.</p>
+
+            <p>Gracias por ser mi amigo, mi novio, mi consejero, mi persona favorita, mi todo.</p>
+
+            <p>De verdad, Mailob, no sabes lo agradecida que estoy de tenerte. No sabes lo mucho que le agradezco a Dios por habernos puesto en la misma foto desde el kínder, por habernos cruzado de nuevo y por habernos hecho novios.</p>
+
+            <p>Gracias por ser tú. Gracias por amarme así. Gracias por existir.</p>
+
+            <div class="firma-agradecimiento">
+                Te quiero muchísimo, mi amor. Hoy, mañana y siempre. ♥
+            </div>
+        </div>
+    `
+},
+
+17: {
+    titulo: "Algo que no siempre te digo, pero quiero que sepas 💌",
+    html: `
+        <div class="diario-personal">
+            <div class="etiqueta-diario">PÁGINAS DE MI CORAZÓN</div>
+
+            <div class="adorno-diario">♡ ✧ ♡</div>
+
+            <h2>Quiero que me conozcas de verdad</h2>
+
+            <p>Hay cosas que no siempre te digo, Mailob. No porque no las sienta, sino porque a veces me da miedo decirlas. Me da miedo que no te gusten, que te asustes o que te canses.</p>
+
+            <p>Pero hoy sí te lo quiero decir todo, porque quiero que me conozcas de verdad.</p>
+
+            <p>Quiero que sepas de mis inseguridades y de mis celos. Esa parte de mí no es tan bonita, yo lo sé, pero también es algo en lo que quiero trabajar.</p>
+
+            <p>A veces tengo mucho miedo. Miedo de perderte, miedo de que un día te canses, miedo de que todo esto tan bonito se acabe.</p>
+
+            <p>A veces me cuesta manejar esos sentimientos. Puedo pensar demasiado las cosas, imaginar situaciones y sentir inseguridad cuando no sé qué está pasando. Sé que no siempre reacciono de la mejor manera y quiero aprender a expresar lo que siento sin lastimarte ni hacerte sentir limitado.</p>
+
+            <p>Quiero aprender a confiar más, a hablar contigo cuando algo me preocupa y a recordar que los dos necesitamos nuestro espacio, nuestra tranquilidad y nuestra confianza.</p>
+
+            <p>Y quiero que sepas por qué a veces soy así. No es porque no te tenga confianza a ti. Es porque a mí me cuesta demasiado confiar. No estoy acostumbrada a que una persona esté conmigo de verdad, no estoy acostumbrada a que una persona de verdad me ame, no estoy acostumbrada a confiar en una persona.</p>
+
+            <p>Porque cuando yo puse mi confianza en una persona, salí demasiado lastimada. Nadie valoró mi confianza. Y por eso hoy en día me cuesta tanto.</p>
+
+            <p>Pero a pesar de todo eso, yo no quiero que todo esto bonito se termine. Yo quiero quedarme contigo, quiero seguir construyendo esto contigo.</p>
+
+            <p>Y quiero que sepas otra cosa que no te digo seguido, o que casi nunca te he dicho: te amo demasiado. Eres alguien muy importante en mi vida. Eres de mis primeros pensamientos cuando me levanto y de los últimos cuando me duermo.</p>
+
+            <p>También quiero decirte que me encantaría que fuéramos más cariñosos. Más mimados, por mensaje y en persona. Cuando estamos juntos a veces trato de ser muy cariñosa, de hablarte de una forma mimada, pero siento que tal vez a ti no te gusta, no te agrada, no lo sé.</p>
+
+            <p>Y por mensaje también me gustaría que fuéramos más mimados, pero no me atrevo a dar el primer paso porque no sé si a ti te gusta de verdad o no.</p>
+
+            <p>Pero hoy sí me atrevo a decirte: a mí sí me gusta, a mí sí me encantaría. Yo quiero ser más mimada contigo y que tú también seas más mimado conmigo.</p>
+
+            <p>Esto es lo que no siempre te digo, Mailob. Pero quiero que lo sepas, porque eres tú, y contigo quiero ser yo, completa, con lo bonito y con lo no tan bonito también.</p>
+
+            <div class="firma-diario">
+                Te amo, mi amor. Más de lo que te digo. ♥
+            </div>
+        </div>
+    `
+},
 };
 
 // ABRIR CALENDARIO
