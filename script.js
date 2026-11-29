@@ -305,30 +305,56 @@ Te quiero.`
         },
 11: {
             titulo: "Cosas que sueño hacer a tu lado 💭❤️",
-            texto: `Hay tantas cosas que sueño hacer a tu lado, Mailob.
+            html: `
+                <div class="sobre-dia11">
 
-Sueño con seguir celebrando muchos cumpleaños, muchas Navidades, muchos 10 de enero contigo.
+                    <details class="sobre-interactivo">
+                        <summary>
+                            <div class="sobre-cerrado">
+                                <div class="sobre-solapa"></div>
+                                <span class="sello-corazon">♥</span>
+                            </div>
+                            <p class="instruccion-sobre">
+                                Toca el sobre para descubrir tu carta 💌
+                            </p>
+                        </summary>
 
-Sueño con un día entero sin prisas, solo nosotros, riéndonos de tonterías, comiendo lo que nos gusta, y hablando de todo y de nada.
+                        <div class="hoja-carta">
+                            <div class="decoracion-carta">✧ ♡ ✧</div>
 
-Pero también sueño cosas más grandes, cosas que sé que soñamos los dos como pareja.
+                            <h2>Cosas que sueño hacer a tu lado</h2>
 
-Sueño con que cumplamos nuestras metas, que trabajemos duro para poder tener cosas propias, obviamente poder ser independientes.
+                            <p>Hay tantas cosas que sueño hacer a tu lado, Mailob.</p>
 
-Sueño con que el día que seamos independientes, seamos una sola persona, tú y yo, un equipo de verdad, apoyándonos en todo.
+                            <p>Sueño con seguir celebrando muchos cumpleaños, muchas Navidades, muchos 10 de enero contigo.</p>
 
-Sueño con tener una linda familia contigo.
+                            <p>Sueño con un día entero sin prisas, solo nosotros, riéndonos de tonterías, comiendo lo que nos gusta, y hablando de todo y de nada.</p>
 
-Obviamente a mí me encantaría tener un bebé, un varoncito bello como tú, y yo sé que a ti también te encantaría tener a una niña, una niña colocha, rizada igual que yo.
+                            <p>Pero también sueño cosas más grandes, cosas que sé que soñamos los dos como pareja.</p>
 
-Yo amaría andar peinando a esa niña, y sé que tú amarías andar cuidando a nuestro niño.
+                            <p>Sueño con que cumplamos nuestras metas, que trabajemos duro para poder tener cosas propias, obviamente poder ser independientes.</p>
 
-Creo que ambos soñamos con eso, con tener bebés que se parezcan a nosotros, que tengan lo mejor de los dos.
+                            <p>Sueño con que el día que seamos independientes, seamos una sola persona, tú y yo, un equipo de verdad, apoyándonos en todo.</p>
 
-Sueño con verte cumplir tus metas y estar ahí aplaudiéndote, como siempre, y que tú también estés ahí para mí.
+                            <p>Sueño con tener una linda familia contigo.</p>
 
-No sé si todos esos sueños se cumplan tal cual, pero si son contigo, yo ya soy feliz solo de imaginarlos. Porque contigo todo se siente posible.`
-        },    
+                            <p>Obviamente a mí me encantaría tener un bebé, un varoncito bello como tú, y yo sé que a ti también te encantaría tener a una niña, una niña colocha, rizada igual que yo.</p>
+
+                            <p>Yo amaría andar peinando a esa niña, y sé que tú amarías andar cuidando a nuestro niño.</p>
+
+                            <p>Creo que ambos soñamos con eso, con tener bebés que se parezcan a nosotros, que tengan lo mejor de los dos.</p>
+
+                            <p>Sueño con verte cumplir tus metas y estar ahí aplaudiéndote, como siempre, y que tú también estés ahí para mí.</p>
+
+                            <p>No sé si todos esos sueños se cumplan tal cual, pero si son contigo, yo ya soy feliz solo de imaginarlos. Porque contigo todo se siente posible.</p>
+
+                            <div class="final-carta">Ojalá todos esos sueños nos encuentren juntos. ♥</div>
+                        </div>
+                    </details>
+
+                </div>
+            `
+        },   
 };
 
 // ABRIR CALENDARIO
