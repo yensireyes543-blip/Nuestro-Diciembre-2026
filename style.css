@@ -406,15 +406,20 @@ button:hover {
 }
 
 .cerrar-sorpresa {
-    position: absolute;
-    top: 18px;
-    right: 20px;
-    padding: 8px 13px;
+    position: sticky;
+    top: 0;
+    display: block;
+    width: fit-content;
+    margin-left: auto;
+    margin-bottom: 20px;
+    padding: 11px 18px;
     background: var(--vino);
     color: white;
-    font-size: 16px;
+    border: 1px solid var(--dorado);
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    z-index: 10;
 }
-
 .numero-sorpresa {
     color: var(--dorado);
     font-size: 13px;
