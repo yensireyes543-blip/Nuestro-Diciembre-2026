@@ -478,24 +478,27 @@ V
 
 .particula {
     position: absolute;
-    top: -30px;
+    top: -40px;
     display: block;
-    animation-name: caerNieve;
-    animation-timing-function: linear;
-    animation-iteration-count: infinite;
+    visibility: visible;
+    animation-name: caerNieve !important;
+    animation-timing-function: linear !important;
+    animation-iteration-count: infinite !important;
+    animation-play-state: running !important;
+    will-change: transform;
     user-select: none;
 }
 
 .copito {
-    color: #ffffff;
-    text-shadow: 0 0 5px #b9c9d4;
-    opacity: 0.85;
+    color: #91b8d1;
+    text-shadow: 0 0 8px #ffffff, 0 0 12px #91b8d1;
+    opacity: 1;
 }
 
 .corazon {
-    color: #b76b7b;
-    text-shadow: 0 0 5px #e8b9c2;
-    opacity: 0.75;
+    color: #a83e59;
+    text-shadow: 0 0 8px #e8a9b7;
+    opacity: 1;
 }
 
 @keyframes caerNieve {
