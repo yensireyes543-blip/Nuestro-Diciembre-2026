@@ -1,13 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
 
 :root {
-    --crema: #fbf6ed;
-    --beige: #eadcc8;
+    --crema: #faf5ec;
+    --beige: #e9dac5;
     --vino: #762d3c;
-    --vino-oscuro: #4c1e2a;
+    --vino-oscuro: #4b202b;
     --dorado: #b89559;
     --verde: #405b46;
-    --texto: #493b35;
+    --texto: #514039;
 }
 
 * {
@@ -21,60 +21,139 @@ body {
     font-family: 'Poppins', sans-serif;
     color: var(--texto);
     background:
-        radial-gradient(circle at 15% 20%, #fffdf7 0%, transparent 35%),
-        radial-gradient(circle at 85% 80%, #e8d8c4 0%, transparent 35%),
+        radial-gradient(circle at 10% 15%, #fffdf8, transparent 35%),
+        radial-gradient(circle at 90% 85%, #e7d7c2, transparent 40%),
         var(--crema);
     overflow-x: hidden;
 }
 
 main {
-    width: 100%;
     min-height: 100vh;
-    padding: 50px 30px;
+    padding: 55px 35px;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
-#bienvenida {
+.portada {
     width: 100%;
-    max-width: 950px;
-    min-height: 520px;
-    padding: 75px 60px;
-    text-align: center;
-    background: rgba(255, 253, 248, 0.88);
+    max-width: 1120px;
+    min-height: 610px;
+    display: grid;
+    grid-template-columns: 0.95fr 1.05fr;
+    align-items: center;
+    gap: 55px;
+    padding: 55px;
+    position: relative;
+    background: rgba(255, 253, 248, 0.85);
     border: 1px solid var(--dorado);
-    outline: 1px solid rgba(184, 149, 89, 0.25);
+    outline: 1px solid rgba(184,149,89,0.3);
     outline-offset: 9px;
-    box-shadow: 0 20px 60px rgba(76, 30, 42, 0.12);
+    box-shadow: 0 25px 70px rgba(76,30,42,0.12);
+}
+
+.portada::before,
+.portada::after {
+    content: "✦";
+    position: absolute;
+    color: var(--dorado);
+    font-size: 23px;
+}
+
+.portada::before {
+    top: 18px;
+    left: 22px;
+}
+
+.portada::after {
+    bottom: 18px;
+    right: 22px;
+}
+
+.foto-portada {
+    position: relative;
+    padding: 13px;
+    background: #fffdf8;
+    border: 1px solid var(--dorado);
+    box-shadow: 0 15px 35px rgba(76,30,42,0.15);
+    transform: rotate(-2deg);
+}
+
+.foto-portada img {
+    display: block;
+    width: 100%;
+    height: 460px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.detalle-foto {
+    position: absolute;
+    right: -17px;
+    bottom: -18px;
+    width: 48px;
+    height: 48px;
     display: flex;
-    flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 25px;
+    border-radius: 50%;
+    color: white;
+    background: var(--vino);
+    border: 2px solid var(--dorado);
+    font-size: 22px;
 }
 
-#bienvenida h1 {
+.texto-portada {
+    text-align: center;
+    padding: 15px;
+}
+
+.subtitulo {
+    color: var(--dorado);
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.texto-portada h1 {
     font-family: 'Cormorant Garamond', serif;
-    font-size: 64px;
-    font-weight: 600;
     color: var(--vino-oscuro);
+    font-size: 64px;
+    line-height: 1;
+    font-weight: 600;
 }
 
-#bienvenida p {
-    font-size: 16px;
-    letter-spacing: 2px;
-    color: #806d5b;
+.separador {
+    color: var(--dorado);
+    font-size: 22px;
+    margin: 25px 0;
+}
+
+.frase-portada {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--vino);
+    font-size: 27px;
+    line-height: 1.3;
+    margin-bottom: 22px;
+}
+
+.mensaje-portada {
+    font-size: 13px;
+    line-height: 2;
+    color: #79685c;
+    max-width: 390px;
+    margin: 0 auto 30px;
 }
 
 button {
-    border: none;
-    border-radius: 3px;
-    padding: 16px 32px;
+    border: 1px solid var(--dorado);
+    border-radius: 2px;
+    padding: 16px 30px;
     background: var(--vino);
     color: white;
     font-family: 'Poppins', sans-serif;
-    font-size: 14px;
+    font-size: 12px;
     letter-spacing: 1px;
     cursor: pointer;
     transition: 0.3s ease;
@@ -83,7 +162,15 @@ button {
 button:hover {
     background: var(--vino-oscuro);
     transform: translateY(-3px);
-    box-shadow: 0 8px 20px rgba(76, 30, 42, 0.2);
+    box-shadow: 0 8px 20px rgba(76,30,42,0.2);
+}
+
+.firma {
+    margin-top: 23px;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    color: var(--dorado);
+    font-size: 20px;
 }
 
 #calendario {
@@ -108,18 +195,15 @@ button:hover {
 .dia {
     min-height: 115px;
     border: 1px solid var(--dorado);
-    background: rgba(255, 253, 248, 0.9);
+    background: #fffdf8;
     color: var(--vino);
     font-family: 'Cormorant Garamond', serif;
     font-size: 32px;
-    cursor: pointer;
-    transition: 0.3s ease;
 }
 
 .dia:hover {
     background: var(--vino);
     color: white;
-    transform: translateY(-4px);
 }
 
 .dia.bloqueado {
@@ -131,13 +215,19 @@ button:hover {
     display: none !important;
 }
 
-@media (max-width: 700px) {
-    #bienvenida {
-        padding: 45px 20px;
+@media (max-width: 750px) {
+    .portada {
+        grid-template-columns: 1fr;
+        padding: 30px 22px;
+        gap: 35px;
     }
 
-    #bienvenida h1 {
-        font-size: 42px;
+    .foto-portada img {
+        height: 350px;
+    }
+
+    .texto-portada h1 {
+        font-size: 48px;
     }
 
     #dias {
