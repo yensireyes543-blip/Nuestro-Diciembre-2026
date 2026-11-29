@@ -40,7 +40,7 @@ Te amo, mi blanquito bello.
 Yensi
 
 P.D. Si lloras, me mandas foto. Si no lloras, también.`
-     },.
+     },
     2: {
         titulo: "Desde chiquitos estábamos destinados 👧🏻👦🏻",
         texto: `Mira esta foto, Mailob.
