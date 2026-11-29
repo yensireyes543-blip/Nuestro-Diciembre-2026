@@ -1526,3 +1526,42 @@ V
         font-size: 12px;
     }
 }
+/* AJUSTE DE FOTOGRAFÍAS DEL ÁLBUM DEL DÍA 18 */
+
+.pagina-foto {
+    width: 100%;
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 18px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.pagina-foto img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 380px;
+    object-fit: contain;
+    margin: 15px auto;
+    border-radius: 10px;
+}
+
+.interior-album {
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .pagina-foto {
+        padding: 10px;
+    }
+
+    .pagina-foto img {
+        max-height: 280px;
+    }
+}
