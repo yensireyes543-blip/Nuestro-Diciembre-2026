@@ -1124,3 +1124,201 @@ V
         font-size: 14px;
     }
 }
+/* =====================================
+   DIA 15 - POSTAL DE VIAJES
+===================================== */
+
+.postal-viajes {
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 30px 25px;
+    background: #f8efdc;
+    border: 2px solid #c7a875;
+    border-radius: 5px;
+    color: #59443a;
+    font-family: Georgia, serif;
+    box-shadow: 0 8px 25px rgba(60,35,25,0.15);
+    position: relative;
+    text-align: center;
+}
+
+.sello-viajes {
+    display: inline-block;
+    padding: 9px 18px;
+    border: 1px dashed #914e50;
+    color: #914e50;
+    font-size: 12px;
+    letter-spacing: 3px;
+    transform: rotate(-3deg);
+    margin-bottom: 20px;
+}
+
+.decoracion-viajes {
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+.postal-viajes h2 {
+    color: #824b4b;
+    font-size: 27px;
+    margin: 15px 0 25px;
+}
+
+.postal-viajes p {
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: left;
+    margin: 16px 0;
+}
+
+.firma-viajes {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #c7a875;
+    color: #914e50;
+    font-size: 18px;
+    font-style: italic;
+}
+
+
+/* =====================================
+   DIA 16 - CARTA DE AGRADECIMIENTO
+===================================== */
+
+.carta-agradecimiento {
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 35px 28px;
+    background: #fffaf0;
+    border: 1px solid #c7a875;
+    outline: 5px double #e4d2ae;
+    outline-offset: -10px;
+    color: #59443a;
+    font-family: Georgia, serif;
+    box-shadow: 0 8px 25px rgba(60,35,25,0.13);
+}
+
+.encabezado-carta {
+    text-align: center;
+    color: #914e50;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.adorno-carta {
+    text-align: center;
+    color: #c7a875;
+    font-size: 25px;
+    margin: 15px 0;
+}
+
+.carta-agradecimiento h2 {
+    text-align: center;
+    color: #824b4b;
+    font-size: 26px;
+    margin: 20px 0 30px;
+}
+
+.carta-agradecimiento p {
+    font-size: 15px;
+    line-height: 1.85;
+    margin: 17px 0;
+    text-align: left;
+}
+
+.firma-agradecimiento {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #c7a875;
+    color: #914e50;
+    font-style: italic;
+    font-size: 18px;
+}
+
+
+/* =====================================
+   DIA 17 - DIARIO PERSONAL
+===================================== */
+
+.diario-personal {
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 30px 25px;
+    background: #f4e8d9;
+    border: 1px solid #c6a58a;
+    border-radius: 8px;
+    color: #59443a;
+    font-family: Georgia, serif;
+    box-shadow: 0 8px 25px rgba(60,35,25,0.15);
+    position: relative;
+}
+
+.etiqueta-diario {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #824b4b;
+    color: #fffaf0;
+    font-size: 11px;
+    letter-spacing: 2px;
+    border-radius: 3px;
+}
+
+.adorno-diario {
+    text-align: center;
+    color: #a87966;
+    font-size: 27px;
+    margin: 20px 0;
+}
+
+.diario-personal h2 {
+    text-align: center;
+    color: #824b4b;
+    font-size: 25px;
+    margin: 20px 0 28px;
+}
+
+.diario-personal p {
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 17px 0;
+    text-align: left;
+}
+
+.firma-diario {
+    text-align: center;
+    margin-top: 30px;
+    padding: 20px 10px 5px;
+    border-top: 1px dashed #b99578;
+    color: #914e50;
+    font-size: 18px;
+    font-style: italic;
+}
+
+
+/* =====================================
+   ADAPTACION PARA CELULARES
+===================================== */
+
+@media (max-width: 600px) {
+    .postal-viajes,
+    .carta-agradecimiento,
+    .diario-personal {
+        padding: 22px 17px;
+        margin: 12px auto;
+    }
+
+    .postal-viajes h2,
+    .carta-agradecimiento h2,
+    .diario-personal h2 {
+        font-size: 22px;
+    }
+
+    .postal-viajes p,
+    .carta-agradecimiento p,
+    .diario-personal p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+}
