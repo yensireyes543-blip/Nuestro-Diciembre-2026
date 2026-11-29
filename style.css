@@ -257,3 +257,93 @@ button:hover {
         grid-template-columns: repeat(3, 1fr);
     }
 }
+
+
+/* DECORACIÓN DE LAS PUERTAS DE ADVIENTO */
+
+#calendario {
+    padding: 35px;
+    background: rgba(255, 253, 248, 0.75);
+    border: 1px solid var(--dorado);
+    box-shadow: 0 15px 40px rgba(76, 30, 42, 0.08);
+}
+
+#calendario h2 {
+    font-size: 55px;
+    margin-bottom: 12px;
+}
+
+#calendario h2::after {
+    content: " ✧";
+    color: var(--dorado);
+    font-size: 28px;
+}
+
+#dias {
+    gap: 16px;
+    margin-top: 30px;
+}
+
+.dia {
+    position: relative;
+    min-height: 125px;
+    border: 1px solid var(--dorado);
+    border-radius: 5px;
+    background: linear-gradient(145deg, #fffdf8, #f1e5d4);
+    color: var(--vino);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 39px;
+    box-shadow: 0 5px 13px rgba(76, 30, 42, 0.08);
+    transition: all 0.3s ease;
+}
+
+.dia::before {
+    content: "✦";
+    position: absolute;
+    top: 9px;
+    right: 12px;
+    color: var(--dorado);
+    font-size: 15px;
+}
+
+.dia::after {
+    content: "❄";
+    position: absolute;
+    bottom: 7px;
+    left: 12px;
+    color: var(--verde);
+    font-size: 15px;
+}
+
+.dia.bloqueado {
+    background: linear-gradient(145deg, #f0e8dc, #e7dac8);
+    color: #806c5b;
+    opacity: 0.85;
+    cursor: not-allowed;
+}
+
+.dia:not(.bloqueado) {
+    background: linear-gradient(145deg, #fffaf0, #ead7bd);
+    border: 2px solid var(--dorado);
+}
+
+.dia:not(.bloqueado):hover {
+    background: var(--vino);
+    color: white;
+    transform: translateY(-6px);
+    box-shadow: 0 12px 22px rgba(76, 30, 42, 0.2);
+}
+
+.dia:disabled {
+    cursor: not-allowed;
+}
+
+@media (max-width: 750px) {
+    #calendario {
+        padding: 20px 12px;
+    }
+
+    .dia {
+        min-height: 90px;
+    }
+}
