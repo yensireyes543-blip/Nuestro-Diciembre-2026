@@ -441,14 +441,13 @@ Te quiero.`
                 <p>Arma nuestra fotografía y descubre la sorpresa.</p>
             </div>
 
-            <a
-                href="https://www.jigsawplanet.com/?rc=play&pid=179d23103653"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="boton-rompecabezas"
-            >
-                🧩 Armar nuestro rompecabezas
-            </a>
+            <div class="marco-rompecabezas">
+    <iframe
+        src="https://www.jigsawplanet.com/?rc=play&amp;pid=179d23103653&amp;view=iframe"
+        title="Nuestro rompecabezas"
+        allowfullscreen
+    ></iframe>
+</div>
 
             <p>Cuando la armes, me mandas captura para ver si la armaste bien.</p>
 
