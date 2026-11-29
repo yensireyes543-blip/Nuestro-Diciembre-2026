@@ -385,6 +385,43 @@ Te quiero.`
         </div>
     `
 },
+    12: {
+    titulo: "Un recuerdo que me gustaría volver a vivir 🤎",
+
+    html: `
+        <div class="postal-yojoa">
+
+            <div class="sello-yojoa">
+                ✈️ UN RECUERDO NUESTRO
+            </div>
+
+            <h2>Un lugar, mil recuerdos</h2>
+
+            <p>Creo que uno de los recuerdos que me encantaría volver a vivir contigo es uno que vivimos hace poco, Mailob.</p>
+
+            <p>Cuando viajamos, cuando salimos de la ciudad y fuimos al lado de Yojoa.</p>
+
+            <p>Fue una experiencia súper linda. Pudimos convivir nosotros dos como pareja, solos, sin prisas, sin nadie más.</p>
+
+            <p>Estuvimos como tú me decías, prácticamente como si estuviéramos en nuestra casa. Y sí, así lo sentí.</p>
+
+            <p>Porque cuando yo estoy contigo, mi amor, yo me siento en casa. Me siento en el hogar que siempre deseo tener.</p>
+
+            <p>Ese es un recuerdo que me encantaría volver a vivir, y no solo por un cierto tiempo, no solo por cuatro días, sino por toda la vida.</p>
+
+            <p>Poder estar juntos así, poder despertar contigo todos los días, poder hacer cosas simples contigo, como cocinar, reírnos, dormirnos juntos, despertar juntos.</p>
+
+            <p>Y sabes qué, hay otras cositas que me gustaría volver a vivir siempre y siempre, todas esas que solo tú y yo sabemos, que nos hacen sentir tan nosotros.</p>
+
+            <p>Yojoa me quedó en el corazón, no solo por el lugar, sino porque ahí sentí que así sería nuestra vida juntos. Y yo quiero esa vida contigo, para siempre.</p>
+
+            <div class="firma-yojoa">
+                Con amor, para mi compañero de vida. ❤️
+            </div>
+
+        </div>
+    `
+},
 };
 
 // ABRIR CALENDARIO
