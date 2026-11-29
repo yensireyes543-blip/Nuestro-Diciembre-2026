@@ -664,6 +664,134 @@ Te quiero.`
         </div>
     `
 },
+    19: {
+    titulo: "Reto: 10 preguntas 🎄",
+    html: `
+        <div class="reto-navideno19">
+            <div class="decoracion-reto19">
+                <span>✦</span> ❄ <span>✧</span>
+                <p class="etiqueta-reto19">UN RETITO PARA NOSOTROS</p>
+                <h2>Reto: 10 preguntas</h2>
+                <p class="subtitulo-reto19">
+                    Son 10 y me las contestas TODAS con la verdad. 
+                    <span>♡</span>
+                </p>
+            </div>
+
+            <div class="lista-preguntas19">
+
+                <div class="pregunta19 rosa">
+                    <span class="numero19">1</span>
+                    <p>¿Qué es lo primero que se te viene a la mente cuando me ves arreglada o cuando me ves en pijamas?</p>
+                    <svg viewBox="0 0 80 65" aria-hidden="true">
+                        <path d="M15 42 C2 25 18 8 34 17 C45 0 70 12 65 31 C83 44 61 59 44 53 C29 64 13 56 15 42Z" fill="#fff8f0" stroke="#9b5264" stroke-width="2"/>
+                        <path d="M30 36 Q40 25 50 36 Q40 49 30 36Z" fill="#b8324c"/>
+                    </svg>
+                </div>
+
+                <div class="pregunta19 dorado">
+                    <span class="numero19">2</span>
+                    <p>¿Qué tipo de beso mío te gusta más: uno en la frente, en la mejilla o en la boca?</p>
+                    <svg viewBox="0 0 80 65" aria-hidden="true">
+                        <circle cx="29" cy="30" r="16" fill="#e8b18c" stroke="#654139" stroke-width="2"/>
+                        <circle cx="53" cy="30" r="16" fill="#d99a7e" stroke="#654139" stroke-width="2"/>
+                        <path d="M39 34 Q43 39 47 34" fill="none" stroke="#a43d50" stroke-width="3"/>
+                        <path d="M39 9 Q46 0 53 9" fill="none" stroke="#a43d50" stroke-width="2"/>
+                    </svg>
+                </div>
+
+                <div class="pregunta19 lila">
+                    <span class="numero19">3</span>
+                    <p>¿Qué es lo que más te gusta cuando me pongo celosa y te hablo mimada?</p>
+                    <svg viewBox="0 0 80 65" aria-hidden="true">
+                        <path d="M40 55 C5 34 18 7 38 22 C57 4 76 31 40 55Z" fill="#d95b78" stroke="#80364e" stroke-width="2"/>
+                        <circle cx="32" cy="32" r="2.5" fill="#542d36"/>
+                        <circle cx="47" cy="32" r="2.5" fill="#542d36"/>
+                        <path d="M34 40 Q40 46 46 40" fill="none" stroke="#542d36" stroke-width="2"/>
+                    </svg>
+                </div>
+
+                <div class="pregunta19 verde">
+                    <span class="numero19">4</span>
+                    <p>¿Cuál sería el lugar más bonito o inesperado donde te gustaría darme un beso?</p>
+                    <svg viewBox="0 0 80 65" aria-hidden="true">
+                        <path d="M40 54 C12 42 19 20 39 27 C48 10 67 24 40 54Z" fill="#b84a60" stroke="#743443" stroke-width="2"/>
+                        <path d="M40 54 L40 63 M40 58 L25 50 M40 58 L54 48" stroke="#47724c" stroke-width="3" fill="none"/>
+                        <path d="M25 50 Q13 42 20 36 Q30 36 40 58 M54 48 Q68 40 62 34 Q51 37 40 58" fill="#779b6d"/>
+                    </svg>
+                </div>
+
+                <div class="pregunta19 azul">
+                    <span class="numero19">5</span>
+                    <p>¿Qué es lo que más te gusta de mis abrazos?</p>
+                    <svg viewBox="0 0 80 65" aria-hidden="true">
+                        <circle cx="29" cy="22" r="12" fill="#bd896b" stroke="#67483c" stroke-width="2"/>
+                        <circle cx="53" cy="22" r="12" fill="#e0b28d" stroke="#67483c" stroke-width="2"/>
+                        <path d="M14 56 Q10 30 35 38 Q44 29 64 43 L69 58Z" fill="#a65b55" stroke="#67483c" stroke-width="2"/>
+                        <path d="M31 44 Q42 55 53 43" fill="none" stroke="#fff0df" stroke-width="4"/>
+                    </svg>
+                </div>
+
+                <div class="pregunta19 vino">
+                    <span class="numero19">6</span>
+                    <p>¿Cuál es tu recuerdo favorito de esos momentos en los que nos quedamos abrazaditos sin querer separarnos?</p>
+                    <svg viewBox="0 0 80 65" aria-hidden="true">
+                        <rect x="17" y="5" width="47" height="55" rx="3" fill="#fffaf0" stroke="#7d3d4c" stroke-width="3" transform="rotate(-7 40 32)"/>
+                        <rect x="24" y="13" width="34" height="31" fill="#e9d9c9" stroke="#c39a70"/>
+                        <path d="M41 39 C25 29 32 17 41 25 C51 16 58 29 41 39Z" fill="#bd3e55"/>
+                    </svg>
+                </div>
+
+                <div class="pregunta19 rosa">
+                    <span class="numero19">7</span>
+                    <p>¿Qué es lo que más te gusta de mi voz o de mi forma de hablarte?</p>
+                    <svg viewBox="0 0 80 65" aria-hidden="true">
+                        <path d="M17 24 L17 43 Q17 49 24 49 L29 49 L29 57 L40 47 L52 47 Q59 47 59 40 L59 24 Q59 17 52 17 L24 17 Q17 17 17 24Z" fill="#f7d6df" stroke="#9b5264" stroke-width="2"/>
+                        <path d="M30 34 Q35 25 40 34 Q45 43 50 34" fill="none" stroke="#a13f58" stroke-width="3"/>
+                    </svg>
+                </div>
+
+                <div class="pregunta19 dorado">
+                    <span class="numero19">8</span>
+                    <p>Si tuviéramos un día completo solo para nosotros, ¿qué plan organizarías?</p>
+                    <svg viewBox="0 0 80 65" aria-hidden="true">
+                        <rect x="13" y="12" width="54" height="44" rx="5" fill="#fff8e8" stroke="#8c6041" stroke-width="2"/>
+                        <path d="M13 24 H67" stroke="#b54b58" stroke-width="9"/>
+                        <path d="M26 7 V18 M53 7 V18" stroke="#8c6041" stroke-width="4"/>
+                        <path d="M31 40 C24 32 38 29 40 38 C44 29 57 34 40 47Z" fill="#bd435b"/>
+                    </svg>
+                </div>
+
+                <div class="pregunta19 verde">
+                    <span class="numero19">9</span>
+                    <p>¿Qué cosa romántica has querido hacer conmigo, pero todavía no te has atrevido?</p>
+                    <svg viewBox="0 0 80 65" aria-hidden="true">
+                        <rect x="12" y="15" width="56" height="39" rx="4" fill="#fff8ef" stroke="#527052" stroke-width="2"/>
+                        <path d="M13 18 L40 39 L67 18" fill="none" stroke="#527052" stroke-width="2"/>
+                        <path d="M40 35 C29 27 35 20 40 27 C47 19 53 28 40 35Z" fill="#b73d56"/>
+                    </svg>
+                </div>
+
+                <div class="pregunta19 azul">
+                    <span class="numero19">10</span>
+                    <p>Si pudieras pedirme tres cosas para hacerte feliz en un día, ¿qué me pedirías?</p>
+                    <svg viewBox="0 0 80 65" aria-hidden="true">
+                        <path d="M18 36 C3 19 23 8 32 24 C41 8 59 19 44 36 L31 49Z" fill="#b83e55" stroke="#743443" stroke-width="2"/>
+                        <path d="M48 42 C38 31 51 22 57 33 C65 22 76 31 65 43 L57 53Z" fill="#d66b78" stroke="#743443" stroke-width="2"/>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="cierre-reto19">
+                <span>✦</span>
+                <p>Contéstame por WhatsApp una por una. Y quiero respuestas sinceras. ♥</p>
+                <span>❄</span>
+            </div>
+
+            <div class="adorno-inferior19">✧  🎄  ✧  ❄  ✧</div>
+        </div>
+    `
+},
 };
 
 // ABRIR CALENDARIO
