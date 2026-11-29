@@ -208,8 +208,102 @@ Y una de las promesas que yo te puedo hacer es que jamás, jamás, jamás te voy
 Después de ti, jamás va a haber una persona tan especial como tú. Sinceramente, con el corazón en la mano te digo que jamás llegaría a amar a nadie más con la fuerza y con la intensidad con la que te amo a ti.
 
 Te quiero.`
-    }
+    },
+    10: {
+            titulo: "Nuestra Historia ♥",
+            html: `
+                <div class="historia-dia">
+                    <p class="historia-fecha">10 de enero ♥</p>
 
+                    <div class="historia-grid">
+
+                        <details class="recuerdo-card">
+                            <summary>
+                                <h3>Nuestra primera foto</h3>
+                                <img src="primer%20ftt.jpeg" alt="Nuestra primera foto juntos">
+                                <span>♡ Toca para descubrir el recuerdo</span>
+                            </summary>
+                            <p>Esta es una de las primeras fotos que nos tomamos juntos. Si no recuerdo mal, creo que fue la primera.
+
+                            Recuerdo que ese día fui a encontrarte para que vinieras a mi casa. La verdad, estaba muy nerviosa, y creo que tú también lo estabas. Viniste, estuvimos platicando durante un buen rato y después te fuiste.
+
+                            En ese entonces te veía solamente como un amigo, pero, sinceramente, siempre conseguías ponerme nerviosa. Me encantó aquella primera visita y hoy la recuerdo con muchísimo cariño.</p>
+                        </details>
+
+                        <details class="recuerdo-card">
+                            <summary>
+                                <h3>Cuando me visitabas después del colegio</h3>
+                                <img src="dsp%20colegio.jpeg" alt="Cuando me visitabas después del colegio">
+                                <span>♡ Toca para descubrir el recuerdo</span>
+                            </summary>
+                            <p>Para ese entonces ya teníamos más confianza y hablábamos mucho más. Siempre que podías, después de salir del colegio, pasabas a visitarme.
+
+                            Charlábamos durante un buen rato y la verdad es que me encantaba que buscaras ese espacio para verme. Siempre me ponía nerviosa, y ¿sabes qué? Hasta el día de hoy lo sigues haciendo.
+
+                            Me encantaba que, cuando tenías tiempo y oportunidad, eligieras venir a visitarme.</p>
+                        </details>
+
+                        <details class="recuerdo-card">
+                            <summary>
+                                <h3>Una de nuestras primeras salidas</h3>
+                                <img src="salida.jpeg" alt="Una de nuestras primeras salidas">
+                                <span>♡ Toca para descubrir el recuerdo</span>
+                            </summary>
+                            <p>No recuerdo exactamente cuál fue nuestra primera salida ni a dónde fuimos, pero sí recuerdo que esta fue una de las primeras veces que salimos y que ya éramos novios.
+
+                            Creo que algunas de nuestras primeras salidas fueron aquí mismo, en Dos Caminos, aunque no sé si tengo fotografías de esos momentos. Pero esta foto representa una de esas primeras experiencias como pareja.
+
+                            La disfruté muchísimo y, hasta el día de hoy, sigo disfrutando de tu compañía en cualquier momento y en cualquier lugar.</p>
+                        </details>
+
+                        <details class="recuerdo-card">
+                            <summary>
+                                <h3>Nuestro primer 24 en tu casa</h3>
+                                <img src="primer%20navidad.jpeg" alt="Nuestro primer 24 juntos">
+                                <span>♡ Toca para descubrir el recuerdo</span>
+                            </summary>
+                            <p>Podríamos decir que esta fue nuestra primera Navidad juntos. Primero estuvimos un rato en mi casa y después fuimos a la tuya.
+
+                            Estuvimos platicando, riéndonos y divirtiéndonos como siempre. La verdad, pasé un momento muy bonito y regresé a mi casa súper contenta.
+
+                            Aunque no pudimos pasar toda la noche juntos, guardo ese recuerdo con muchísimo cariño.</p>
+                        </details>
+
+                        <details class="recuerdo-card">
+                            <summary>
+                                <h3>Nuestra primera salida de la ciudad</h3>
+                                <img src="primer%20viaje.jpeg" alt="Nuestra primera salida de la ciudad">
+                                <span>♡ Toca para descubrir el recuerdo</span>
+                            </summary>
+                            <p>Desde que comenzamos a planear aquella salida estaba súper emocionada. Me costaba creer que íbamos a salir por varios días, que tendríamos una casa para nosotros y que podríamos disfrutar de nuestra compañía sin las prisas de siempre.
+
+                            Y aunque no fueron literalmente 24/7 ni estuvimos toda la semana, fueron días que disfruté demasiado.
+
+                            Ese 14 de octubre de 2026 se convirtió en una de las mejores experiencias para mí. Me encantó todo: cada momento, cada conversación y simplemente poder compartir esos días contigo. Fue muchísimo más bonito de lo que imaginaba.</p>
+                        </details>
+
+                        <details class="recuerdo-card">
+                            <summary>
+                                <h3>Y aquí seguimos…</h3>
+                                <img src="continuamos.jpeg" alt="Y aquí seguimos juntos">
+                                <span>♡ Toca para descubrir el recuerdo</span>
+                            </summary>
+                            <p>Y hoy, mientras abres esta fotografía, este 10 de diciembre de 2026, quiero que recuerdes que seguimos aquí.
+
+                            Después de tantas etapas, tantas experiencias, tantas fotografías y tantos recuerdos, nuestra historia continúa escribiéndose.
+
+                            Y espero, de todo corazón, que podamos seguir agregando muchísimas fotografías, aventuras y momentos a esta historia durante muchísimos años más.
+
+                            Porque esta historia todavía tiene muchísimo por contar. ♥</p>
+                        </details>
+
+                    </div>
+
+                    <p class="historia-final">Nuestra historia favorita sigue escribiéndose ♥</p>
+                </div>
+            `
+        },
+    
 };
 
 // ABRIR CALENDARIO
@@ -233,7 +327,7 @@ function mostrarSorpresa(numero) {
 
     tituloSorpresa.textContent = sorpresa.titulo;
 
-    contenidoSorpresa.textContent = sorpresa.texto;
+   contenidoSorpresa.innerHTML = sorpresa.html || sorpresa.texto;
 
     calendario.hidden = true;
     ventanaSorpresa.hidden = false;
