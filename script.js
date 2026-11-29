@@ -303,7 +303,32 @@ Te quiero.`
                 </div>
             `
         },
-    
+11: {
+            titulo: "Cosas que sueño hacer a tu lado 💭❤️",
+            texto: `Hay tantas cosas que sueño hacer a tu lado, Mailob.
+
+Sueño con seguir celebrando muchos cumpleaños, muchas Navidades, muchos 10 de enero contigo.
+
+Sueño con un día entero sin prisas, solo nosotros, riéndonos de tonterías, comiendo lo que nos gusta, y hablando de todo y de nada.
+
+Pero también sueño cosas más grandes, cosas que sé que soñamos los dos como pareja.
+
+Sueño con que cumplamos nuestras metas, que trabajemos duro para poder tener cosas propias, obviamente poder ser independientes.
+
+Sueño con que el día que seamos independientes, seamos una sola persona, tú y yo, un equipo de verdad, apoyándonos en todo.
+
+Sueño con tener una linda familia contigo.
+
+Obviamente a mí me encantaría tener un bebé, un varoncito bello como tú, y yo sé que a ti también te encantaría tener a una niña, una niña colocha, rizada igual que yo.
+
+Yo amaría andar peinando a esa niña, y sé que tú amarías andar cuidando a nuestro niño.
+
+Creo que ambos soñamos con eso, con tener bebés que se parezcan a nosotros, que tengan lo mejor de los dos.
+
+Sueño con verte cumplir tus metas y estar ahí aplaudiéndote, como siempre, y que tú también estés ahí para mí.
+
+No sé si todos esos sueños se cumplan tal cual, pero si son contigo, yo ya soy feliz solo de imaginarlos. Porque contigo todo se siente posible.`
+        },    
 };
 
 // ABRIR CALENDARIO
