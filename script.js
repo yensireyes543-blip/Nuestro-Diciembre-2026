@@ -626,6 +626,44 @@ Te quiero.`
         </div>
     `
 },
+    18: {
+    titulo: "Nuestros momentos espontáneos 📸♥",
+    html: `
+        <div class="album-dia18">
+
+            <div class="portada-album" id="portadaAlbum18">
+                <div class="adorno-album">✧ ♡ ✧</div>
+                <p class="etiqueta-album">NUESTROS RECUERDOS</p>
+                <h2>Nuestros momentos espontáneos</h2>
+                <p>14 fotografías, muchos recuerdos y una historia bonita.</p>
+                <div class="icono-album">📖</div>
+                <button onclick="abrirAlbum18()">Abrir nuestro álbum ♥</button>
+            </div>
+
+            <div class="interior-album" id="interiorAlbum18" hidden>
+                <p class="titulo-interior">Un pedacito de nosotros ♥</p>
+
+                <div class="pagina-foto">
+                    <span class="esquina-album">✧</span>
+                    <img id="fotoAlbum18" src="1.jpeg"
+                         alt="Nuestro recuerdo">
+                    <span class="pie-album">Un recuerdo contigo ♥</span>
+                </div>
+
+                <div class="controles-album">
+                    <button onclick="cambiarFotoAlbum18(-1)">← Anterior</button>
+                    <span id="contadorAlbum18">1 / 14</span>
+                    <button onclick="cambiarFotoAlbum18(1)">Siguiente →</button>
+                </div>
+
+                <p class="mensaje-album">
+                    Estas son fotos que me encantan porque pasaron sin planearlas. ♥
+                </p>
+            </div>
+
+        </div>
+    `
+},
 };
 
 // ABRIR CALENDARIO
@@ -741,5 +779,39 @@ function cerrarCartaDia11() {
 
     if (sobre) {
         sobre.open = false;
+    }
+}
+let fotoActualAlbum18 = 1;
+
+function abrirAlbum18() {
+    fotoActualAlbum18 = 1;
+
+    document.getElementById("portadaAlbum18").hidden = true;
+    document.getElementById("interiorAlbum18").hidden = false;
+
+    actualizarFotoAlbum18();
+}
+
+function cambiarFotoAlbum18(direccion) {
+    fotoActualAlbum18 += direccion;
+
+    if (fotoActualAlbum18 > 14) {
+        fotoActualAlbum18 = 1;
+    }
+
+    if (fotoActualAlbum18 < 1) {
+        fotoActualAlbum18 = 14;
+    }
+
+    actualizarFotoAlbum18();
+}
+
+function actualizarFotoAlbum18() {
+    const foto = document.getElementById("fotoAlbum18");
+    const contador = document.getElementById("contadorAlbum18");
+
+    if (foto && contador) {
+        foto.src = fotoActualAlbum18 + ".jpeg";
+        contador.textContent = fotoActualAlbum18 + " / 14";
     }
 }
