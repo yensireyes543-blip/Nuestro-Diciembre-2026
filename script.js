@@ -304,57 +304,87 @@ Te quiero.`
             `
         },
 11: {
-            titulo: "Cosas que sueño hacer a tu lado 💭❤️",
-            html: `
-                <div class="sobre-dia11">
+    titulo: "Cosas que sueño hacer a tu lado 💭❤️",
+    html: `
+        <div class="sobre-dia11">
 
-                    <details class="sobre-interactivo">
-                        <summary>
-                            <div class="sobre-cerrado">
-                                <div class="sobre-solapa"></div>
-                                <span class="sello-corazon">♥</span>
-                            </div>
-                            <p class="instruccion-sobre">
-                                Toca el sobre para descubrir tu carta 💌
-                            </p>
-                        </summary>
+            <details class="sobre-interactivo">
+                <summary>
+                    <div class="sobre-cerrado">
+                        <div class="sobre-solapa"></div>
+                        <span class="sello-corazon">♥</span>
+                    </div>
+                    <p class="instruccion-sobre">
+                        Toca el sobre para descubrir tu carta 💌
+                    </p>
+                </summary>
 
-                        <div class="hoja-carta">
-                            <div class="decoracion-carta">✧ ♡ ✧</div>
+                <div class="librito-carta">
 
-                            <h2>Cosas que sueño hacer a tu lado</h2>
+                    <div class="pagina-librito activa" data-pagina="0">
+                        <div class="decoracion-carta">✧ ♡ ✧</div>
+                        <h2>Cosas que sueño hacer a tu lado</h2>
 
-                            <p>Hay tantas cosas que sueño hacer a tu lado, Mailob.</p>
+                        <p>Hay tantas cosas que sueño hacer a tu lado, Mailob.</p>
 
-                            <p>Sueño con seguir celebrando muchos cumpleaños, muchas Navidades, muchos 10 de enero contigo.</p>
+                        <p>Sueño con seguir celebrando muchos cumpleaños, muchas Navidades, muchos 10 de enero contigo.</p>
 
-                            <p>Sueño con un día entero sin prisas, solo nosotros, riéndonos de tonterías, comiendo lo que nos gusta, y hablando de todo y de nada.</p>
+                        <p>Sueño con un día entero sin prisas, solo nosotros, riéndonos de tonterías, comiendo lo que nos gusta, y hablando de todo y de nada.</p>
 
-                            <p>Pero también sueño cosas más grandes, cosas que sé que soñamos los dos como pareja.</p>
+                        <p>Pero también sueño cosas más grandes, cosas que sé que soñamos los dos como pareja.</p>
 
-                            <p>Sueño con que cumplamos nuestras metas, que trabajemos duro para poder tener cosas propias, obviamente poder ser independientes.</p>
-
-                            <p>Sueño con que el día que seamos independientes, seamos una sola persona, tú y yo, un equipo de verdad, apoyándonos en todo.</p>
-
-                            <p>Sueño con tener una linda familia contigo.</p>
-
-                            <p>Obviamente a mí me encantaría tener un bebé, un varoncito bello como tú, y yo sé que a ti también te encantaría tener a una niña, una niña colocha, rizada igual que yo.</p>
-
-                            <p>Yo amaría andar peinando a esa niña, y sé que tú amarías andar cuidando a nuestro niño.</p>
-
-                            <p>Creo que ambos soñamos con eso, con tener bebés que se parezcan a nosotros, que tengan lo mejor de los dos.</p>
-
-                            <p>Sueño con verte cumplir tus metas y estar ahí aplaudiéndote, como siempre, y que tú también estés ahí para mí.</p>
-
-                            <p>No sé si todos esos sueños se cumplan tal cual, pero si son contigo, yo ya soy feliz solo de imaginarlos. Porque contigo todo se siente posible.</p>
-
-                            <div class="final-carta">Ojalá todos esos sueños nos encuentren juntos. ♥</div>
+                        <div class="navegacion-carta">
+                            <span>1 de 3</span>
+                            <button onclick="cambiarPaginaCarta(1)">Siguiente →</button>
                         </div>
-                    </details>
+                    </div>
+
+                    <div class="pagina-librito" data-pagina="1">
+                        <div class="decoracion-carta">✧ ♡ ✧</div>
+
+                        <p>Sueño con que cumplamos nuestras metas, que trabajemos duro para poder tener cosas propias, obviamente poder ser independientes.</p>
+
+                        <p>Sueño con que el día que seamos independientes, seamos una sola persona, tú y yo, un equipo de verdad, apoyándonos en todo.</p>
+
+                        <p>Sueño con tener una linda familia contigo.</p>
+
+                        <p>Obviamente a mí me encantaría tener un bebé, un varoncito bello como tú, y yo sé que a ti también te encantaría tener a una niña, una niña colocha, rizada igual que yo.</p>
+
+                        <div class="navegacion-carta">
+                            <button onclick="cambiarPaginaCarta(0)">← Anterior</button>
+                            <span>2 de 3</span>
+                            <button onclick="cambiarPaginaCarta(2)">Siguiente →</button>
+                        </div>
+                    </div>
+
+                    <div class="pagina-librito" data-pagina="2">
+                        <div class="decoracion-carta">✧ ♡ ✧</div>
+
+                        <p>Yo amaría andar peinando a esa niña, y sé que tú amarías andar cuidando a nuestro niño.</p>
+
+                        <p>Creo que ambos soñamos con eso, con tener bebés que se parezcan a nosotros, que tengan lo mejor de los dos.</p>
+
+                        <p>Sueño con verte cumplir tus metas y estar ahí aplaudiéndote, como siempre, y que tú también estés ahí para mí.</p>
+
+                        <p>No sé si todos esos sueños se cumplan tal cual, pero si son contigo, yo ya soy feliz solo de imaginarlos. Porque contigo todo se siente posible.</p>
+
+                        <div class="final-carta">
+                            Ojalá todos esos sueños nos encuentren juntos. ♥
+                        </div>
+
+                        <div class="navegacion-carta">
+                            <button onclick="cambiarPaginaCarta(1)">← Anterior</button>
+                            <span>3 de 3</span>
+                            <button onclick="cerrarCartaDia11()">Cerrar carta ♥</button>
+                        </div>
+                    </div>
 
                 </div>
-            `
-        },   
+            </details>
+
+        </div>
+    `
+},
 };
 
 // ABRIR CALENDARIO
@@ -456,4 +486,19 @@ for (let i = 0; i < 30; i++) {
     particula.style.fontSize = (10 + Math.random() * 13) + "px";
 
     capaAnimacion.appendChild(particula);
+}
+function cambiarPaginaCarta(numero) {
+    const paginas = document.querySelectorAll(".pagina-librito");
+
+    paginas.forEach((pagina, indice) => {
+        pagina.classList.toggle("activa", indice === numero);
+    });
+}
+
+function cerrarCartaDia11() {
+    const sobre = document.querySelector(".sobre-interactivo");
+
+    if (sobre) {
+        sobre.open = false;
+    }
 }
