@@ -2517,3 +2517,396 @@ V
         font-size: 23px;
     }
 }
+/* =====================================
+   DÍA 24 - LA ÚLTIMA CARTA DE NAVIDAD
+===================================== */
+
+.dia24-navidad {
+    position: relative;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 28px 16px;
+    overflow: hidden;
+    border-radius: 22px;
+    text-align: center;
+    color: #573b36;
+    background:
+        radial-gradient(circle at 15% 15%, #fff 0 2px, transparent 3px),
+        radial-gradient(circle at 85% 25%, #fff 0 2px, transparent 3px),
+        linear-gradient(145deg, #fffaf1, #f0e2d9, #fff8ed);
+    border: 2px solid #d7bd91;
+    box-shadow: 0 10px 30px rgba(75, 39, 35, 0.15);
+}
+
+.dia24-navidad::before,
+.dia24-navidad::after {
+    content: "❄   ✦   ❄   ✧   ❄   ✦   ❄";
+    position: absolute;
+    left: 0;
+    width: 100%;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 19px;
+    letter-spacing: 12px;
+    pointer-events: none;
+    animation: nieveDecorativa24 8s linear infinite;
+}
+
+.dia24-navidad::before {
+    top: 5%;
+}
+
+.dia24-navidad::after {
+    top: 45%;
+    animation-delay: -4s;
+}
+
+@keyframes nieveDecorativa24 {
+    0% {
+        transform: translateY(-15px);
+        opacity: 0;
+    }
+    20%, 80% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(45px);
+        opacity: 0;
+    }
+}
+
+.decoracion-dia24 {
+    color: #a98a54;
+    font-size: 24px;
+    letter-spacing: 8px;
+    margin-bottom: 12px;
+}
+
+.etiqueta-dia24 {
+    color: #9b3845;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 5px;
+}
+
+.dia24-navidad > h2 {
+    color: #762d3c;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    line-height: 1.3;
+    margin: 12px 0;
+}
+
+.intro-dia24 {
+    color: #795c50;
+    font-size: 15px;
+    font-style: italic;
+    margin-bottom: 28px;
+}
+
+/* SOBRE */
+
+.escena-sobre24 {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 8px 30px;
+    min-height: 220px;
+    perspective: 900px;
+}
+
+.sobre24 {
+    position: relative;
+    width: min(290px, 85%);
+    height: 165px;
+    margin: 10px auto 20px;
+    background: #792f3d;
+    border-radius: 8px;
+    box-shadow: 0 12px 22px rgba(65, 30, 32, 0.25);
+    transition: transform 0.8s ease;
+}
+
+.sobre24-cuerpo {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    border-radius: 8px;
+    background: linear-gradient(145deg, #873c49, #642631);
+    clip-path: polygon(0 0, 50% 62%, 100% 0, 100% 100%, 0 100%);
+}
+
+.sobre24-solapa {
+    position: absolute;
+    z-index: 3;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #9a4b54;
+    clip-path: polygon(0 0, 100% 0, 50% 58%);
+    transform-origin: top center;
+    transition: transform 0.8s ease;
+    backface-visibility: hidden;
+}
+
+.texto-sobre24 {
+    position: absolute;
+    z-index: 4;
+    bottom: 18px;
+    left: 0;
+    width: 100%;
+    color: #f7e7c6;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.sello24 {
+    position: absolute;
+    z-index: 5;
+    top: 66px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    color: #f9e5b8;
+    background: radial-gradient(circle, #d2ad68, #96703d);
+    border: 2px solid #f3dba9;
+    box-shadow: 0 3px 8px #432326;
+    font-size: 19px;
+    transition: opacity 0.4s ease;
+}
+
+.sobre24.abierto .sobre24-solapa {
+    transform: rotateX(180deg);
+}
+
+.sobre24.abierto .sello24 {
+    opacity: 0;
+}
+
+.sobre24.abierto {
+    transform: translateY(-5px);
+}
+
+.boton-abrir24 {
+    position: relative;
+    z-index: 6;
+    padding: 13px 23px;
+    border: 1px solid #d6b77e;
+    border-radius: 30px;
+    background: #762d3c;
+    color: #fff6e8;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 12px rgba(75, 39, 35, 0.18);
+    transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.boton-abrir24:hover {
+    background: #963f4b;
+    transform: translateY(-3px);
+}
+
+/* PERGAMINO QUE SE DESENROLLA */
+
+.pergamino24 {
+    position: relative;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transform: scaleY(0.04);
+    transform-origin: top center;
+    margin: 0 auto;
+    width: 100%;
+    transition:
+        max-height 2.5s ease,
+        opacity 1.2s ease,
+        transform 2.1s cubic-bezier(.2,.75,.25,1),
+        margin 1s ease;
+}
+
+.pergamino24.desenrollado {
+    max-height: 12000px;
+    opacity: 1;
+    overflow: visible;
+    transform: scaleY(1);
+    margin: 20px auto;
+}
+
+.pergamino-contenido24 {
+    position: relative;
+    padding: 32px 22px;
+    text-align: left;
+    background:
+        radial-gradient(ellipse at top left, rgba(255,255,255,.8), transparent 55%),
+        linear-gradient(135deg, #fff9e9, #f2e3c9, #fff8e9);
+    border: 2px solid #d5bd91;
+    border-radius: 5px 5px 12px 12px;
+    box-shadow: 0 10px 25px rgba(75, 48, 35, 0.18);
+}
+
+.pergamino-contenido24::before,
+.pergamino-contenido24::after {
+    content: "✦";
+    position: absolute;
+    color: #b18b4e;
+    font-size: 23px;
+}
+
+.pergamino-contenido24::before {
+    top: 12px;
+    left: 13px;
+}
+
+.pergamino-contenido24::after {
+    bottom: 12px;
+    right: 13px;
+}
+
+.adorno-carta24 {
+    text-align: center;
+    color: #a78a55;
+    font-size: 23px;
+    letter-spacing: 8px;
+    margin-bottom: 22px;
+}
+
+.texto-carta24 {
+    color: #49352f;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.texto-carta24 p {
+    margin: 0 0 19px;
+    white-space: normal;
+}
+
+.texto-carta24 h2 {
+    color: #792f3d;
+    font-size: 23px;
+    line-height: 1.4;
+    text-align: center;
+    margin: 8px 0 25px;
+}
+
+.texto-carta24 h3 {
+    color: #873847;
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 23px 0;
+}
+
+.texto-carta24 strong {
+    color: #762d3c;
+}
+
+.posdata24 {
+    padding-top: 15px;
+    border-top: 1px dashed #c5a777;
+    font-style: italic;
+}
+
+.final-dia24 {
+    margin-top: 30px;
+    padding-top: 22px;
+    text-align: center;
+    border-top: 1px solid #d5bd91;
+}
+
+.final-dia24 span {
+    color: #a98a54;
+    font-size: 23px;
+    letter-spacing: 7px;
+}
+
+.final-dia24 h2 {
+    color: #762d3c;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    line-height: 1.5;
+    margin-top: 15px;
+}
+
+.adorno-inferior24 {
+    color: #a98a54;
+    font-size: 21px;
+    letter-spacing: 7px;
+    margin-top: 25px;
+}
+
+/* COLOCHITOS NEGROS */
+
+.colochito24 {
+    position: absolute;
+    z-index: 8;
+    top: 45%;
+    left: 50%;
+    color: #171311;
+    font-size: 29px;
+    font-weight: bold;
+    pointer-events: none;
+    animation: saltarColochito24 2s ease-out forwards;
+}
+
+.colochito24:nth-of-type(1) { --x: -130px; --y: -85px; }
+.colochito24:nth-of-type(2) { --x: 125px; --y: -100px; }
+.colochito24:nth-of-type(3) { --x: -105px; --y: 75px; }
+.colochito24:nth-of-type(4) { --x: 110px; --y: 80px; }
+.colochito24:nth-of-type(5) { --x: -65px; --y: -125px; }
+.colochito24:nth-of-type(6) { --x: 70px; --y: -130px; }
+.colochito24:nth-of-type(7) { --x: -145px; --y: 10px; }
+.colochito24:nth-of-type(8) { --x: 145px; --y: 15px; }
+.colochito24:nth-of-type(9) { --x: -35px; --y: 115px; }
+.colochito24:nth-of-type(10) { --x: 40px; --y: 120px; }
+
+@keyframes saltarColochito24 {
+    0% {
+        opacity: 0;
+        transform: translate(0, 0) rotate(0deg) scale(.3);
+    }
+    25% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+        transform: translate(var(--x), var(--y)) rotate(300deg) scale(1.2);
+    }
+}
+
+@media (max-width: 480px) {
+    .dia24-navidad {
+        padding: 23px 11px;
+    }
+
+    .dia24-navidad > h2 {
+        font-size: 23px;
+    }
+
+    .pergamino-contenido24 {
+        padding: 28px 16px;
+    }
+
+    .texto-carta24 {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .texto-carta24 h2 {
+        font-size: 20px;
+    }
+
+    .texto-carta24 h3 {
+        font-size: 16px;
+    }
+
+    .colochito24 {
+        font-size: 23px;
+    }
+}
