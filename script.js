@@ -831,6 +831,73 @@ Te quiero.`
         </div>
     `
 },
+    21: {
+    titulo: "Lo que siento cuando escucho tu voz 💌",
+    html: `
+        <div class="dia21-carta">
+
+            <div class="encabezado-dia21">
+                <span>✦ ❄ 🎄 ❄ ✦</span>
+                <p>DÍA 21</p>
+                <h2>Una cartita para ti</h2>
+                <p>Hay algo que quiero que leas...</p>
+            </div>
+
+            <div class="escena-sobre21" id="escenaSobre21">
+
+                <div class="carta-salida21" id="cartaSalida21">
+                    <div class="papel-carta21">
+
+                        <div class="decoracion-carta21">✧ ♥ ✧</div>
+
+                        <h2>Lo que siento cuando escucho tu voz</h2>
+
+                        <p class="saludo-carta21">Mailob, ♥</p>
+
+                        <p>Mailob, no sé si te das cuenta, pero cuando me hablas me pasa algo raro.</p>
+
+                        <p>Se me acelera el corazón, me pongo nerviosa y a la vez me siento en paz. Como si con solo tu voz todo lo malo se me olvidara.</p>
+
+                        <p>Me gusta cómo me hablas, cómo me dices mi niña, cómo me haces reír aunque esté enojada.</p>
+
+                        <p>Si pudiera, me quedaría escuchándote toda la noche, solo por escucharte.</p>
+
+                        <p>¿Sabes qué siento yo cuando me hablas? Que soy tu favorita.</p>
+
+                        <p class="final-carta21">TE AMOOOOOOOOOOOOOOOO ❤️</p>
+
+                        <div class="adorno-final21">🎧 ♡ 🎄</div>
+
+                    </div>
+                </div>
+
+                <div class="sobre21">
+                    <div class="parte-trasera21"></div>
+                    <div class="solapa21"></div>
+                    <div class="frente-sobre21"></div>
+                    <div class="sello-sobre21">♥</div>
+                    <div class="lazo-sobre21">🎀</div>
+                </div>
+
+            </div>
+
+            <button class="boton-abrir21" onclick="abrirCarta21()">
+                ♥ Abrir mi cartita ♥
+            </button>
+
+            <button class="boton-cerrar21" onclick="cerrarCarta21()" style="display:none;">
+                ↩ Volver a cerrar el sobre
+            </button>
+
+            <p class="instruccion-dia21">
+                Tengo algo bonito que decirte... ♥
+            </p>
+
+            <div class="decoracion-inferior21">✧ 🎄 ❄ ♥ ❄ 🎄 ✧</div>
+
+        </div>
+    `
+},
 };
 
 // ABRIR CALENDARIO
@@ -1088,3 +1155,34 @@ observadorRaspa20.observe(document.body, {
     childList: true,
     subtree: true
 });
+function abrirCarta21() {
+    const escena = document.getElementById("escenaSobre21");
+    const botonAbrir = document.querySelector(".boton-abrir21");
+    const botonCerrar = document.querySelector(".boton-cerrar21");
+    const instruccion = document.querySelector(".instruccion-dia21");
+
+    if (!escena) return;
+
+    escena.classList.add("sobre-abierto21");
+
+    botonAbrir.style.display = "none";
+    botonCerrar.style.display = "inline-block";
+
+    instruccion.textContent = "Una cartita escrita especialmente para ti. ♥";
+}
+
+function cerrarCarta21() {
+    const escena = document.getElementById("escenaSobre21");
+    const botonAbrir = document.querySelector(".boton-abrir21");
+    const botonCerrar = document.querySelector(".boton-cerrar21");
+    const instruccion = document.querySelector(".instruccion-dia21");
+
+    if (!escena) return;
+
+    escena.classList.remove("sobre-abierto21");
+
+    botonCerrar.style.display = "none";
+    botonAbrir.style.display = "inline-block";
+
+    instruccion.textContent = "Tengo algo bonito que decirte... ♥";
+}
