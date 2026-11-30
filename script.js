@@ -88,6 +88,11 @@ Gracias por la chepia, Mailob. Me pasaste las tareas y sin darte cuenta me ganas
     4: {
         titulo: "Foto 📸",
         texto: `Esta foto es de hace uuuuuh, la primera vez que viniste a mi casa y apenas empezábamos a ser amigos.
+        <img
+    src="PRIMER.jpeg"
+    alt="Nuestra primera fotografía"
+    style="display:block; width:min(320px, 85%); max-height:360px; object-fit:contain; margin:20px auto; border-radius:14px; box-shadow:0 5px 16px rgba(0,0,0,0.18);"
+>
 
 Y miranos ahora.
 
@@ -147,7 +152,14 @@ Por fin nos habíamos besado.
 
 Y a pesar de que llevemos bastante tiempo juntos, siempre me pongo nerviosa con tus besos y siempre los disfruto como si fuese el primero.
 
-Te quiero, Amor.`
+Te quiero, Amor.
+
+<img
+    src="BESO.jpeg"
+    alt="Nuestro primer beso"
+    style="display:block; width:min(320px, 85%); max-height:360px; object-fit:contain; margin:20px auto; border-radius:14px; box-shadow:0 5px 18px rgba(0,0,0,0.18);"
+>
+`
     },
 
    7: {
