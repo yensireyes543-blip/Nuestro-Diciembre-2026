@@ -2136,3 +2136,231 @@ V
         font-size: 13px;
     }
 }
+/* DÍA 22 - CARTITA NAVIDEÑA */
+
+.dia22-carta {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 15px 10px;
+    box-sizing: border-box;
+    text-align: center;
+    background: #fff8ef;
+    border: 2px solid #c6a16c;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.encabezado-dia22 {
+    color: #843747;
+    padding: 10px;
+}
+
+.encabezado-dia22 span {
+    color: #b58b42;
+    font-size: 22px;
+}
+
+.encabezado-dia22 p {
+    font-size: 13px;
+    margin: 8px;
+}
+
+.encabezado-dia22 h2 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    color: #843747;
+    margin: 10px;
+}
+
+.escena-sobre22 {
+    position: relative;
+    width: 100%;
+    max-width: 430px;
+    height: 340px;
+    margin: 20px auto;
+    perspective: 1000px;
+}
+
+.sobre22 {
+    position: absolute;
+    width: 100%;
+    height: 230px;
+    bottom: 20px;
+    left: 0;
+    z-index: 4;
+}
+
+.parte-trasera22 {
+    position: absolute;
+    inset: 0;
+    background: #244b38;
+    border-radius: 10px;
+}
+
+.frente-sobre22 {
+    position: absolute;
+    inset: 0;
+    background: #376b4b;
+    clip-path: polygon(0 0, 50% 65%, 100% 0, 100% 100%, 0 100%);
+    border-radius: 10px;
+}
+
+.solapa22 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 65%;
+    background: #527d55;
+    clip-path: polygon(0 0, 100% 0, 50% 100%);
+    transform-origin: top;
+    transition: transform 1s ease;
+    z-index: 6;
+}
+
+.sello-sobre22 {
+    position: absolute;
+    top: 83px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #d5b16e;
+    color: #78283a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+    z-index: 7;
+    box-shadow: 0 3px 8px #183b2a;
+}
+
+.lazo-sobre22 {
+    position: absolute;
+    bottom: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 27px;
+    z-index: 8;
+}
+
+.carta-salida22 {
+    position: absolute;
+    bottom: 35px;
+    left: 5%;
+    width: 90%;
+    height: 260px;
+    overflow: hidden;
+    background: #f8eddb;
+    border: 2px solid #c4a477;
+    border-radius: 5px;
+    box-sizing: border-box;
+    z-index: 3;
+    transition: all 1.4s ease;
+    box-shadow: 0 4px 12px rgba(60, 30, 20, .2);
+}
+
+.papel-carta22 {
+    padding: 20px 18px;
+    color: #49342e;
+    font-family: Georgia, serif;
+    text-align: left;
+}
+
+.papel-carta22 h2 {
+    text-align: center;
+    color: #843747;
+    font-size: 21px;
+    margin: 12px 0 20px;
+}
+
+.papel-carta22 p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 12px 0;
+}
+
+.adorno-carta22,
+.adorno-final22 {
+    text-align: center;
+    color: #a77b38;
+    font-size: 22px;
+}
+
+.papel-carta22 .despedida-carta22 {
+    color: #843747;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.papel-carta22 .firma-carta22 {
+    color: #843747;
+    font-style: italic;
+    text-align: right;
+    font-weight: bold;
+}
+
+.sobre-abierto22 .solapa22 {
+    transform: rotateX(180deg);
+    z-index: 1;
+}
+
+.sobre-abierto22 .sello-sobre22,
+.sobre-abierto22 .lazo-sobre22 {
+    opacity: 0;
+    transition: opacity .3s;
+}
+
+.sobre-abierto22 .carta-salida22 {
+    z-index: 9;
+    bottom: 35px;
+    height: auto;
+    max-height: 620px;
+    overflow-y: auto;
+    transform: translateY(-95px);
+    transition: all 1.4s ease;
+}
+
+.boton-abrir22,
+.boton-cerrar22 {
+    background: #84283b;
+    color: #fff4e9;
+    border: 2px solid #c49b62;
+    border-radius: 30px;
+    padding: 12px 22px;
+    font-size: 14px;
+    cursor: pointer;
+    margin: 8px;
+}
+
+.instruccion-dia22 {
+    color: #74404a;
+    font-size: 13px;
+}
+
+.decoracion-inferior22 {
+    color: #a77b42;
+    letter-spacing: 5px;
+    margin-top: 15px;
+}
+
+@media (max-width: 480px) {
+    .escena-sobre22 {
+        height: 320px;
+    }
+
+    .sobre22 {
+        height: 205px;
+    }
+
+    .papel-carta22 {
+        padding: 15px 12px;
+    }
+
+    .papel-carta22 p {
+        font-size: 13px;
+    }
+}
