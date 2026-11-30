@@ -823,10 +823,6 @@ Te quiero.`
                 <canvas id="raspaCanvas20"></canvas>
             </div>
 
-            <button class="boton-raspar20" onclick="iniciarRaspa20()">
-                ✨ Descubrir mi cupón
-            </button>
-
             <p class="instruccion-raspa20" id="instruccionRaspa20">
                 Mantén presionado el clic y arrastra el mouse sobre el cupón.
             </p>
@@ -986,26 +982,28 @@ function actualizarFotoAlbum18() {
         contador.textContent = fotoActualAlbum18 + " / 14";
     }
 }
-let raspaIniciado20 = false;
-let raspaDescubierto20 = false;
-
-function iniciarRaspa20() {
+function prepararRaspa20() {
     const canvas = document.getElementById("raspaCanvas20");
-    const boton = document.querySelector(".boton-raspar20");
-    const instruccion = document.getElementById("instruccionRaspa20");
 
-    if (!canvas || raspaIniciado20) return;
+    if (!canvas || canvas.dataset.preparado === "si") return;
 
     const rect = canvas.getBoundingClientRect();
 
-    canvas.width = Math.round(rect.width * window.devicePixelRatio);
-    canvas.height = Math.round(rect.height * window.devicePixelRatio);
+    if (rect.width === 0 || rect.height === 0) {
+        requestAnimationFrame(prepararRaspa20);
+        return;
+    }
+
+    const dpr = window.devicePixelRatio || 1;
+
+    canvas.width = Math.round(rect.width * dpr);
+    canvas.height = Math.round(rect.height * dpr);
 
     const ctx = canvas.getContext("2d");
-    ctx.scale(window.devicePixelRatio, window.devicePixelRatio);
+    ctx.scale(dpr, dpr);
 
     const degradado = ctx.createLinearGradient(0, 0, rect.width, rect.height);
-    degradado.addColorStop(0, "#a9a9a9");
+    degradado.addColorStop(0, "#999999");
     degradado.addColorStop(0.5, "#eeeeee");
     degradado.addColorStop(1, "#999999");
 
@@ -1020,14 +1018,12 @@ function iniciarRaspa20() {
     ctx.font = "14px Georgia";
     ctx.fillText("✦ Tu sorpresa está escondida ✦", rect.width / 2, rect.height / 2 + 22);
 
-    raspaIniciado20 = true;
-    boton.style.display = "none";
-    instruccion.textContent = "¡Arrastra el mouse sobre toda la tarjeta para descubrirla! ♥";
+    canvas.dataset.preparado = "si";
 
     let raspando = false;
 
     function raspar(e) {
-        if (!raspando || raspaDescubierto20) return;
+        if (!raspando || canvas.dataset.descubierto === "si") return;
 
         const r = canvas.getBoundingClientRect();
         const x = e.clientX - r.left;
@@ -1038,7 +1034,7 @@ function iniciarRaspa20() {
         ctx.arc(x, y, 25, 0, Math.PI * 2);
         ctx.fill();
 
-        comprobarRaspa20(ctx, canvas, instruccion);
+        comprobarRaspa20(ctx, canvas);
     }
 
     canvas.addEventListener("pointerdown", (e) => {
@@ -1048,18 +1044,15 @@ function iniciarRaspa20() {
     });
 
     canvas.addEventListener("pointermove", raspar);
-
     canvas.addEventListener("pointerup", () => raspando = false);
     canvas.addEventListener("pointercancel", () => raspando = false);
 }
 
-function comprobarRaspa20(ctx, canvas, instruccion) {
-    if (raspaDescubierto20) return;
+function comprobarRaspa20(ctx, canvas) {
+    if (canvas.dataset.descubierto === "si") return;
 
     const datos = ctx.getImageData(
-        0, 0,
-        canvas.width / window.devicePixelRatio,
-        canvas.height / window.devicePixelRatio
+        0, 0, canvas.width, canvas.height
     ).data;
 
     let transparentes = 0;
@@ -1071,9 +1064,27 @@ function comprobarRaspa20(ctx, canvas, instruccion) {
     const porcentaje = transparentes / (datos.length / 4);
 
     if (porcentaje > 0.45) {
-        raspaDescubierto20 = true;
+        canvas.dataset.descubierto = "si";
         canvas.style.opacity = "0";
         canvas.style.pointerEvents = "none";
-        instruccion.textContent = "¡SORPRESA DESCUBIERTA! ❤️🎄";
+
+        const instruccion = document.getElementById("instruccionRaspa20");
+
+        if (instruccion) {
+            instruccion.textContent = "¡SORPRESA DESCUBIERTA! ❤️🎄";
+        }
     }
 }
+
+const observadorRaspa20 = new MutationObserver(() => {
+    const canvas = document.getElementById("raspaCanvas20");
+
+    if (canvas && canvas.dataset.preparado !== "si") {
+        prepararRaspa20();
+    }
+});
+
+observadorRaspa20.observe(document.body, {
+    childList: true,
+    subtree: true
+});
