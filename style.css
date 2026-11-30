@@ -47,7 +47,7 @@ main {
     gap: 45px;
     padding: 45px;
     position: relative;
-    background: rgba(255, 253, 248, 0.92);
+   background: linear-gradient(135deg, #174b38, #286044);
     border: 1px solid var(--dorado);
     outline: 1px solid rgba(184,149,89,0.3);
     outline-offset: 7px;
@@ -115,6 +115,7 @@ main {
 .texto-portada {
     text-align: center;
     padding: 15px;
+    color: #f7f1e3;
 }
 
 .subtitulo {
@@ -127,7 +128,7 @@ main {
 
 .texto-portada h1 {
     font-family: 'Cormorant Garamond', serif;
-    color: var(--vino-oscuro);
+   color: #f7f1e3;
     font-size: 54px;
     line-height: 1.1;
     font-weight: 600;
@@ -2979,4 +2980,19 @@ V
     .colochito24 {
         font-size: 36px !important;
     }
+}
+/* BOTONES DE LA PORTADA NAVIDEÑA */
+.portada button,
+.portada a {
+    background: linear-gradient(135deg, #b89555, #d8bd7c);
+    color: #173d2d;
+    border: 1px solid #e8d7a5;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.portada button:hover,
+.portada a:hover {
+    background: #f1e5c5;
+    color: #174b38;
+    transform: translateY(-2px);
 }
