@@ -3016,3 +3016,134 @@ filter: none;
     padding: 3px;
     pointer-events: none;
 }
+/* =================================
+   SECCIÓN TU AVANCE - NAVIDAD 2026
+================================= */
+
+.seccion-avance {
+    margin: 30px auto;
+    padding: 25px;
+    max-width: 900px;
+    background: rgba(255, 250, 242, 0.96);
+    border: 1px solid #d8c5ad;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(70, 35, 30, 0.10);
+    color: #542d35;
+}
+
+.seccion-avance h2 {
+    text-align: center;
+    color: #702d3d;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.mensaje-avance {
+    text-align: center;
+    color: #82666a;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.estadisticas-avance {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.tarjeta-estadistica {
+    background: #f5eee5;
+    border: 1px solid #e2d2bd;
+    border-radius: 14px;
+    padding: 18px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    text-align: center;
+}
+
+.icono-avance {
+    font-size: 23px;
+}
+
+.tarjeta-estadistica strong {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    color: #853e4d;
+}
+
+.tarjeta-estadistica span:last-child {
+    font-size: 13px;
+    color: #745b5b;
+}
+
+.progreso-contenedor {
+    margin-top: 28px;
+}
+
+.progreso-titulos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    color: #643440;
+    font-size: 14px;
+}
+
+.barra-progreso-fondo {
+    width: 100%;
+    height: 13px;
+    background: #e8ded2;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.barra-progreso {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        #7d3547,
+        #c49a55
+    );
+    border-radius: 20px;
+    transition: width 0.7s ease;
+}
+
+.frase-progreso {
+    text-align: center;
+    color: #98745d;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 13px;
+    margin-top: 17px;
+}
+
+/* ADAPTACIÓN PARA CELULARES */
+
+@media (max-width: 480px) {
+
+    .seccion-avance {
+        margin: 20px 12px;
+        padding: 18px;
+    }
+
+    .estadisticas-avance {
+        gap: 10px;
+    }
+
+    .tarjeta-estadistica {
+        padding: 15px 7px;
+    }
+
+    .tarjeta-estadistica strong {
+        font-size: 25px;
+    }
+
+    .progreso-titulos {
+        font-size: 12px;
+    }
+}
