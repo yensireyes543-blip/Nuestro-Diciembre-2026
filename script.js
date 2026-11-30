@@ -961,6 +961,66 @@ Te quiero.`
         </div>
     `
 },
+    23: {
+    titulo: "¡La Navidad se acerca! 🎄",
+    html: `
+        <div class="dia23-cuenta">
+
+            <div class="encabezado-dia23">
+                <span>✦ ❄ 🎄 ❄ ✦</span>
+                <p>DÍA 23</p>
+                <h2>¡La Navidad se acerca!</h2>
+                <p>Cada segundo nos acerca más... ♥</p>
+            </div>
+
+            <div class="reloj-navideno23">
+
+                <h3>FALTA PARA NAVIDAD</h3>
+
+                <div class="contador23">
+
+                    <div class="unidad-tiempo23">
+                        <span id="dias23">00</span>
+                        <p>DÍAS</p>
+                    </div>
+
+                    <div class="unidad-tiempo23">
+                        <span id="horas23">00</span>
+                        <p>HORAS</p>
+                    </div>
+
+                    <div class="unidad-tiempo23">
+                        <span id="minutos23">00</span>
+                        <p>MINUTOS</p>
+                    </div>
+
+                    <div class="unidad-tiempo23">
+                        <span id="segundos23">00</span>
+                        <p>SEGUNDOS</p>
+                    </div>
+
+                </div>
+
+                <p class="fecha-navidad23">
+                    ✦ 24 DE DICIEMBRE DE 2026 ✦
+                </p>
+
+            </div>
+
+            <div class="mensaje-final23">
+                <span>🎄 ✧ ♥ ✧ 🎄</span>
+                <h2>Ya casi, ya casi nos vemos mi amor.</h2>
+                <div class="regalo23">🎁</div>
+                <p>Mañana se abre la última ventanita.</p>
+            </div>
+
+            <div class="adorno-inferior23">
+                ✧ ❄ 🎄 ♥ 🎄 ❄ ✧
+            </div>
+
+        </div>
+    `
+},
 };
 
 // ABRIR CALENDARIO
@@ -1280,3 +1340,55 @@ function cerrarCarta22() {
 
     instruccion.textContent = "Tengo una sorpresa preparada especialmente para ti. ♥";
 }
+let intervaloCuenta23 = null;
+
+function actualizarCuenta23() {
+    const dias = document.getElementById("dias23");
+    const horas = document.getElementById("horas23");
+    const minutos = document.getElementById("minutos23");
+    const segundos = document.getElementById("segundos23");
+
+    if (!dias || !horas || !minutos || !segundos) return;
+
+    const fechaNavidad = new Date(2026, 11, 24, 0, 0, 0);
+    const ahora = new Date();
+
+    let diferencia = fechaNavidad.getTime() - ahora.getTime();
+
+    if (diferencia < 0) diferencia = 0;
+
+    const diasRestantes = Math.floor(diferencia / (1000 * 60 * 60 * 24));
+    const horasRestantes = Math.floor((diferencia / (1000 * 60 * 60)) % 24);
+    const minutosRestantes = Math.floor((diferencia / (1000 * 60)) % 60);
+    const segundosRestantes = Math.floor((diferencia / 1000) % 60);
+
+    dias.textContent = String(diasRestantes).padStart(2, "0");
+    horas.textContent = String(horasRestantes).padStart(2, "0");
+    minutos.textContent = String(minutosRestantes).padStart(2, "0");
+    segundos.textContent = String(segundosRestantes).padStart(2, "0");
+}
+
+function iniciarCuenta23() {
+    const contador = document.getElementById("dias23");
+
+    if (!contador) return;
+
+    actualizarCuenta23();
+
+    if (intervaloCuenta23) {
+        clearInterval(intervaloCuenta23);
+    }
+
+    intervaloCuenta23 = setInterval(actualizarCuenta23, 1000);
+}
+
+const observadorCuenta23 = new MutationObserver(() => {
+    if (document.getElementById("dias23")) {
+        iniciarCuenta23();
+    }
+});
+
+observadorCuenta23.observe(document.body, {
+    childList: true,
+    subtree: true
+});
