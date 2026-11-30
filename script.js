@@ -852,8 +852,6 @@ Te quiero.`
 
                         <h2>Lo que siento cuando escucho tu voz</h2>
 
-                        <p class="saludo-carta21">Mailob, ♥</p>
-
                         <p>Mailob, no sé si te das cuenta, pero cuando me hablas me pasa algo raro.</p>
 
                         <p>Se me acelera el corazón, me pongo nerviosa y a la vez me siento en paz. Como si con solo tu voz todo lo malo se me olvidara.</p>
