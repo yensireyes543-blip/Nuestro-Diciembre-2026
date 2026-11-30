@@ -1021,6 +1021,97 @@ Te quiero.`
         </div>
     `
 },
+    24: {
+    titulo: "¡Feliz Navidad, mi amor! 🎄❤️",
+    html: `
+        <div class="dia24-navidad">
+
+            <div class="decoracion-dia24">
+                ✦ ❄ 🎄 ❄ ✦
+            </div>
+
+            <p class="etiqueta-dia24">24 DE DICIEMBRE</p>
+            <h2>Feliz Navidad, mi persona favorita</h2>
+
+            <p class="intro-dia24">
+                Tengo una última cosita preparada para ti...
+            </p>
+
+            <div class="escena-sobre24">
+
+                <div class="sobre24" id="sobre24">
+                    <div class="sobre24-solapa"></div>
+                    <div class="sobre24-cuerpo"></div>
+                    <div class="sello24">♥</div>
+                    <p class="texto-sobre24">
+                        Para mi persona favorita
+                    </p>
+                </div>
+
+                <button class="boton-abrir24"
+                    onclick="abrirCarta24()">
+                    Abrir mi última carta ❤️
+                </button>
+
+            </div>
+
+            <div class="pergamino24" id="pergamino24">
+
+                <div class="pergamino-contenido24">
+                    <div class="adorno-carta24">✦ ❄ ♥ ❄ ✦</div>
+
+                    <div class="texto-carta24">
+
+                        <h2>¡FELIZ NAVIDAD, MAILOB!</h2>
+
+                        <p>Y llegamos al último día… ¡A nuestra última ventanita! 🥹</p>
+
+                        <p>Primero que nada, quiero darte las gracias. Gracias por haber abierto cada uno de estos 24 días, por dedicar un ratito de tu tiempo a leerme, por acompañarme en esta pequeña aventura que preparé con tanto amor para ti.</p>
+
+                        <p>No sé si te imaginas cuánto cariño hay detrás de cada fotografía, cada carta, cada pregunta, cada recuerdo y cada sorpresa. En cada ventanita intenté regalarte un pedacito de nosotros, recordarte momentos que hemos vivido, contarte cosas que quizás no te digo todos los días y, sobre todo, hacerte sentir lo importante que eres para mí.</p>
+
+                        <p>Este calendario fue mi manera de estar cerquita de ti durante diciembre, incluso en esos días en los que no podíamos vernos. Quería que tuvieras algo mío para abrir cada día, algo que te recordara que hay alguien que piensa en ti, que te quiere muchísimo y que disfruta tenerte en su vida.</p>
+
+                        <h3>Y ahora sí, mi amor… ¡FELIZ NAVIDAD! 🎄❤️</h3>
+
+                        <p><strong>Si estás leyendo esto antes de que nos veamos</strong>, quiero que sepas que tengo muchísimas ganas de verte. Espero que cuando llegue ese momento podamos pasarla súper bonito, que nos riamos, que disfrutemos juntos y que podamos guardar otro recuerdo lindo de nosotros. Quiero darte un abrazo de esos que no quiero terminar, llenarte de besitos y, por supuesto, preguntarte si te gustó mi calendario. JAJAJA.</p>
+
+                        <p>Y, por cierto, tengo una sorpresita para ti. Hay algo que te voy a dar cuando nos veamos. Espero que te guste muchísimo. Es algo que en algún momento mencionaste, y yo, que tengo buena memoria para esas cositas tuyas, traté de conseguirlo. Así que tendrás que esperar a verme para descubrir qué es. Espero que te guste, mi amor. ❤️</p>
+
+                        <p><strong>Pero si estás leyendo esto después de habernos visto</strong>, espero que hayas disfrutado tanto como yo nuestra Navidad, que te hayas sentido querido, consentido y feliz. Espero que mi compañía haya sido uno de tus regalitos favoritos de este día.</p>
+
+                        <p>Y también espero que te haya gustado la sorpresa que te preparé y que ya tuviste oportunidad de descubrir. La conseguí pensando en ti, recordando eso que alguna vez mencionaste, y de verdad espero haber acertado. ❤️</p>
+
+                        <p>Y quiero que sepas algo: más allá de los regalos, las fechas especiales y todas las sorpresas, para mí lo más bonito siempre será poder compartir momentos contigo.</p>
+
+                        <p>Gracias por estos 24 días, por todos los recuerdos que ya tenemos y por los que todavía nos faltan por crear. Gracias por ser parte de mi vida, por ser mi amigo, mi novio y esa persona con la que me encanta compartir hasta las cosas más sencillas.</p>
+
+                        <p>Ojalá esta sea una de muchísimas Navidades que podamos celebrar juntos. Que nos queden muchos diciembres, muchos abrazos, muchas fotografías, muchas risas y muchísimos motivos para seguir eligiéndonos.</p>
+
+                        <p>Y si algún día vuelves a abrir este calendario, quiero que recuerdes lo bonito que fue nuestro diciembre de 2026 y todo el amor con el que preparé cada uno de estos días.</p>
+
+                        <h3>Te amo, mi blanquito bello. Feliz Navidad, mi amor. ❤️</h3>
+
+                        <p>Con muchísimo cariño,</p>
+                        <h3>Tu Yensi. 💌</h3>
+
+                        <p class="posdata24">P. D. Ahora sí, se acabó el calendario. Ya no hay más ventanitas escondidas… aunque todavía me quedan muchísimas cosas bonitas por vivir contigo. 😘</p>
+
+                    </div>
+
+                    <div class="final-dia24">
+                        <span>✦ ❄ ♥ ❄ ✦</span>
+                        <h2>Fin de nuestro diciembre, pero no de nuestra historia. ❤️</h2>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="adorno-inferior24">🎄 ✧ ♥ ✧ 🎄</div>
+
+        </div>
+    `
+},
 };
 
 // ABRIR CALENDARIO
@@ -1394,3 +1485,36 @@ observadorCuenta23.observe(document.body, {
     childList: true,
     subtree: true
 });
+function abrirCarta24() {
+    const sobre = document.getElementById("sobre24");
+    const pergamino = document.getElementById("pergamino24");
+
+    if (!sobre || !pergamino) return;
+    if (sobre.classList.contains("abierto")) return;
+
+    sobre.classList.add("abierto");
+
+    crearColochitos24();
+
+    setTimeout(() => {
+        pergamino.classList.add("desenrollado");
+    }, 900);
+}
+
+function crearColochitos24() {
+    const escena = document.querySelector(".escena-sobre24");
+
+    if (!escena || escena.dataset.colochitos === "listos") return;
+
+    escena.dataset.colochitos = "listos";
+
+    for (let i = 0; i < 10; i++) {
+        const colocho = document.createElement("span");
+
+        colocho.className = "colochito24";
+        colocho.textContent = "〰";
+        colocho.setAttribute("aria-hidden", "true");
+
+        escena.appendChild(colocho);
+    }
+}
