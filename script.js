@@ -1202,15 +1202,42 @@ function crearCalendario() {
 
         boton.classList.add("dia");
 
-        // MODO DE PRUEBA: TODOS LOS DÍAS ABIERTOS
-        const desbloqueado = true;
+// DESBLOQUEO AUTOMÁTICO POR FECHA - HONDURAS
+const partes = new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/Tegucigalpa",
+    year: "numeric",
+    month: "numeric",
+    day: "numeric"
+}).formatToParts(new Date());
 
-        boton.textContent = numero;
+const anio = Number(partes.find(p => p.type === "year").value);
+const mes = Number(partes.find(p => p.type === "month").value);
+const dia = Number(partes.find(p => p.type === "day").value);
 
-        boton.addEventListener("click", () => {
-            mostrarSorpresa(numero);
-        });
+let diaActual = 0;
 
+if (anio > 2026 || (anio === 2026 && mes > 12)) {
+    diaActual = 24;
+} else if (anio === 2026 && mes === 12) {
+    diaActual = dia;
+}
+
+const desbloqueado = numero <= diaActual;
+
+boton.textContent = numero;
+
+if (!desbloqueado) {
+    boton.classList.add("bloqueado");
+}
+
+boton.addEventListener("click", () => {
+    if (!desbloqueado) {
+        alert("Todavía no, mi amor. ❤️ Esta sorpresita se abrirá cuando llegue su día. ¡Tené paciencia!");
+        return;
+    }
+
+    mostrarSorpresa(numero);
+});
         contenedorDias.appendChild(boton);
     }
 }
