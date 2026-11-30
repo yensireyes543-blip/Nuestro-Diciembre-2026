@@ -1381,9 +1381,11 @@ function iniciarCuenta23() {
 
     intervaloCuenta23 = setInterval(actualizarCuenta23, 1000);
 }
-
 const observadorCuenta23 = new MutationObserver(() => {
-    if (document.getElementById("dias23")) {
+    if (
+        document.getElementById("dias23") &&
+        !intervaloCuenta23
+    ) {
         iniciarCuenta23();
     }
 });
