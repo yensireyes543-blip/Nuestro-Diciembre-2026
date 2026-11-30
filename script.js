@@ -44,6 +44,11 @@ P.D. Si lloras, me mandas foto. Si no lloras, también.`
     2: {
         titulo: "Desde chiquitos estábamos destinados 👧🏻👦🏻",
         texto: `Mira esta foto, Mailob.
+        <img
+    src="KINDER.jpeg"
+    alt="Nuestra fotografía del kinder"
+    style="display:block; width:min(320px, 85%); max-height:360px; object-fit:contain; margin:20px auto; border-radius:14px; box-shadow:0 5px 16px rgba(0,0,0,0.18);"
+>
 
 Esta es del kínder, cuando teníamos como 5 o 6 años. Promoción 2011, Jardín de Niños Guadalupe López.
 
