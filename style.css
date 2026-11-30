@@ -3000,7 +3000,7 @@ V
 
 .dia.bloqueado {
     position: relative;
-   opacity: 1;
+   opacity: 5;
 filter: none;
     cursor: not-allowed;
 }
