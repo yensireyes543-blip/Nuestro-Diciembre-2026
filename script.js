@@ -1222,8 +1222,7 @@ if (anio > 2026 || (anio === 2026 && mes > 12)) {
     diaActual = dia;
 }
 
-const desbloqueado = numero <= diaActual;
-
+const desbloqueado = new Date().getMonth() === 11 && numero <= diaActual;
 boton.textContent = numero;
 
 if (!desbloqueado) {
