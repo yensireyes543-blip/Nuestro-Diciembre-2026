@@ -145,20 +145,35 @@ Y a pesar de que llevemos bastante tiempo juntos, siempre me pongo nerviosa con 
 Te quiero, Amor.`
     },
 
-    7: {
-        titulo: "Tu canción 🎶",
-        texto: `La verdad no tengo una canción súper favorita, no soy mucho para las canciones.
+   7: {
+    titulo: "Tu canción 🎶",
+    texto: `
+        <p>La verdad no tengo una canción súper favorita, no soy mucho para las canciones, pero hay una canción que cuando la escucho tú te me vienes a la mente.</p>
 
-Pero si pudiera dedicarte una, sería esta.
+        <p>Si pudiera dedicarte una, sería esta.</p>
 
-Hay una canción que cuando la escucho, tú te me vienes a la mente.
+        <p style="text-align:center; font-weight:bold; margin-top:25px;">
+            "Querer Querernos" - Canserbero.
+        </p>
 
-"Querer Querernos" – Canserbero.
+        <img
+            src="cancionn.jpeg"
+            alt="Nuestra canción: Querer Querernos"
+            style="
+                display:block;
+                width: min(220px, 80%);
+                height:auto;
+                margin:20px auto;
+                border-radius:14px;
+                box-shadow:0 5px 16px rgba(0,0,0,0.18);
+            "
+        >
 
-Cada vez que suena, pienso en nosotros, en lo que somos, en lo que queremos ser.
+        <p>Cada vez que suena, pienso en nosotros, en lo que somos, en lo que queremos ser.</p>
 
-Te quiero.`
-    },
+        <p>Te quiero. ❤️</p>
+    `
+},
 
     8: {
         titulo: "Carta de amor 💌",
