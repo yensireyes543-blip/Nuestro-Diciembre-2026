@@ -1234,7 +1234,8 @@ boton.addEventListener("click", () => {
         alert("Todavía no, mi amor. ❤️ Esta sorpresita se abrirá cuando llegue su día. ¡Tené paciencia!");
         return;
     }
-
+registrarDiaAbierto(numero);
+actualizarAvance();
     mostrarSorpresa(numero);
 });
         contenedorDias.appendChild(boton);
@@ -1576,3 +1577,47 @@ function crearColochitos24() {
         escena.appendChild(colocho);
     }
 }
+// ======================================
+// CONTADOR DE AVANCE - NUESTRO DICIEMBRE
+// ======================================
+
+function registrarDiaAbierto(numero) {
+    let diasAbiertos = JSON.parse(
+        localStorage.getItem("diasAbiertos") || "[]"
+    );
+
+    if (!diasAbiertos.includes(numero)) {
+        diasAbiertos.push(numero);
+        localStorage.setItem(
+            "diasAbiertos",
+            JSON.stringify(diasAbiertos)
+        );
+    }
+}
+
+function actualizarAvance() {
+    const diasAbiertos = JSON.parse(
+        localStorage.getItem("diasAbiertos") || "[]"
+    );
+
+    const abiertos = diasAbiertos.length;
+    const pendientes = 24 - abiertos;
+    const porcentaje = Math.round((abiertos / 24) * 100);
+
+    document.getElementById("diasAbiertos").textContent = abiertos;
+
+    document.getElementById("diasPendientes").textContent = pendientes;
+
+    document.getElementById("sorpresasDescubiertas").textContent = abiertos;
+
+    document.getElementById("porcentajeAvance").textContent = porcentaje + "%";
+
+    document.getElementById("textoProgreso").textContent =
+        abiertos + " de 24 días";
+
+    document.getElementById("barraProgreso").style.width =
+        porcentaje + "%";
+}
+
+// Mostrar el progreso al cargar la página
+actualizarAvance();
