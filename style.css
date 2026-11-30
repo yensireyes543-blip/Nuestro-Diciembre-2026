@@ -2996,3 +2996,23 @@ V
     color: #174b38;
     transform: translateY(-2px);
 }
+/* DÍAS QUE TODAVÍA NO SE PUEDEN ABRIR */
+
+.dia.bloqueado {
+    position: relative;
+    opacity: 0.60;
+    filter: saturate(0.65);
+    cursor: not-allowed;
+}
+
+.dia.bloqueado::after {
+    content: "🔒";
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    font-size: 13px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    padding: 3px;
+    pointer-events: none;
+}
