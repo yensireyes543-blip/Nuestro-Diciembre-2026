@@ -896,6 +896,71 @@ Te quiero.`
         </div>
     `
 },
+    22: {
+    titulo: "Una sorpresa para ti, mi amor 💌",
+    html: `
+        <div class="dia22-carta">
+
+            <div class="encabezado-dia22">
+                <span>✦ 🎄 ❄ 🎄 ✦</span>
+                <p>DÍA 22</p>
+                <h2>Una sorpresa para ti</h2>
+                <p>Hay algo que quiero contarte...</p>
+            </div>
+
+            <div class="escena-sobre22" id="escenaSobre22">
+
+                <div class="carta-salida22" id="cartaSalida22">
+                    <div class="papel-carta22">
+
+                        <div class="adorno-carta22">✧ ♥ ✧</div>
+
+                        <h2>Una cartita para ti</h2>
+
+                        <p><strong>Hola mi amor:</strong></p>
+
+                        <p>Aquí va un video bien bonito que te hice con todo mi amor, pero esta página necia no me dejó subirlo porque pesaba mucho.</p>
+
+                        <p>Así que cuando veas esto, escríbeme y dime: «Amor, pásame el video del día 22» y yo te lo mando al instante solo para ti.</p>
+
+                        <p class="despedida-carta22">
+                            Te amo, mi blanquito bello. ❤️
+                        </p>
+
+                        <p class="firma-carta22">De Yensi</p>
+
+                        <div class="adorno-final22">🎄 ♥ 🎀</div>
+
+                    </div>
+                </div>
+
+                <div class="sobre22">
+                    <div class="parte-trasera22"></div>
+                    <div class="frente-sobre22"></div>
+                    <div class="solapa22"></div>
+                    <div class="sello-sobre22">♥</div>
+                    <div class="lazo-sobre22">🎀</div>
+                </div>
+
+            </div>
+
+            <button class="boton-abrir22" onclick="abrirCarta22()">
+                ♥ Abrir mi cartita ♥
+            </button>
+
+            <button class="boton-cerrar22" onclick="cerrarCarta22()" style="display:none;">
+                ↩ Volver a cerrar
+            </button>
+
+            <p class="instruccion-dia22">
+                Tengo una sorpresa preparada especialmente para ti. ♥
+            </p>
+
+            <div class="decoracion-inferior22">✧ ❄ 🎄 ♥ 🎄 ❄ ✧</div>
+
+        </div>
+    `
+},
 };
 
 // ABRIR CALENDARIO
@@ -1183,4 +1248,35 @@ function cerrarCarta21() {
     botonAbrir.style.display = "inline-block";
 
     instruccion.textContent = "Tengo algo bonito que decirte... ♥";
+}
+function abrirCarta22() {
+    const escena = document.getElementById("escenaSobre22");
+    const botonAbrir = document.querySelector(".boton-abrir22");
+    const botonCerrar = document.querySelector(".boton-cerrar22");
+    const instruccion = document.querySelector(".instruccion-dia22");
+
+    if (!escena) return;
+
+    escena.classList.add("sobre-abierto22");
+
+    botonAbrir.style.display = "none";
+    botonCerrar.style.display = "inline-block";
+
+    instruccion.textContent = "Esta cartita está hecha especialmente para ti. ♥";
+}
+
+function cerrarCarta22() {
+    const escena = document.getElementById("escenaSobre22");
+    const botonAbrir = document.querySelector(".boton-abrir22");
+    const botonCerrar = document.querySelector(".boton-cerrar22");
+    const instruccion = document.querySelector(".instruccion-dia22");
+
+    if (!escena) return;
+
+    escena.classList.remove("sobre-abierto22");
+
+    botonCerrar.style.display = "none";
+    botonAbrir.style.display = "inline-block";
+
+    instruccion.textContent = "Tengo una sorpresa preparada especialmente para ti. ♥";
 }
