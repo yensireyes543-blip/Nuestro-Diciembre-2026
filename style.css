@@ -2910,3 +2910,73 @@ V
         font-size: 23px;
     }
 }
+/* AJUSTE FINAL: CARTA 24 CENTRADA EN PANTALLA */
+
+.dia24-navidad {
+    overflow: visible;
+}
+
+.pergamino24 {
+    position: fixed !important;
+    top: 50% !important;
+    left: 50% !important;
+    width: min(650px, calc(100vw - 28px)) !important;
+    max-height: 0;
+    margin: 0 !important;
+    z-index: 99999;
+    opacity: 0;
+    visibility: hidden;
+    overflow-y: auto;
+    overflow-x: hidden;
+    pointer-events: none;
+    transform: translate(-50%, -50%) scaleY(0.04) !important;
+    transform-origin: center center;
+    transition:
+        max-height 1.8s ease,
+        opacity 1s ease,
+        transform 1.8s ease,
+        visibility 1s ease;
+}
+
+.pergamino24.desenrollado {
+    max-height: 78vh !important;
+    opacity: 1;
+    visibility: visible;
+    overflow-y: auto;
+    pointer-events: auto;
+    transform: translate(-50%, -50%) scaleY(1) !important;
+    margin: 0 !important;
+}
+
+.pergamino-contenido24 {
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 100%;
+}
+
+/* COLOCHITOS NEGROS MÁS VISIBLES */
+
+.colochito24 {
+    color: #080706 !important;
+    font-family: Georgia, serif;
+    font-size: 43px !important;
+    font-weight: 900;
+    text-shadow:
+        1px 2px 2px rgba(0,0,0,0.35),
+        0 0 8px rgba(0,0,0,0.15);
+    z-index: 100000;
+}
+
+@media (max-width: 480px) {
+    .pergamino24 {
+        width: calc(100vw - 22px) !important;
+    }
+
+    .pergamino24.desenrollado {
+        max-height: 78vh !important;
+    }
+
+    .colochito24 {
+        font-size: 36px !important;
+    }
+}
