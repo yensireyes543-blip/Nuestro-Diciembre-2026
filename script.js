@@ -1597,17 +1597,30 @@ function crearColochitos24() {
 // CONTADOR DE AVANCE - NUESTRO DICIEMBRE
 // ======================================
 
-function registrarDiaAbierto(numero) {
+async function registrarDiaAbierto(numero) {
     let diasAbiertos = JSON.parse(
         localStorage.getItem("diasAbiertos") || "[]"
     );
 
     if (!diasAbiertos.includes(numero)) {
         diasAbiertos.push(numero);
+
         localStorage.setItem(
             "diasAbiertos",
             JSON.stringify(diasAbiertos)
         );
+    }
+
+    if (auth.currentUser) {
+        try {
+            await db.collection("PROGRESO")
+                .doc("GERSON")
+                .update({
+                    DIAS_ABIERTOS: firebase.firestore.FieldValue.arrayUnion(numero)
+                });
+        } catch (error) {
+            console.error("Error guardando el progreso:", error);
+        }
     }
 }
 
@@ -1667,6 +1680,7 @@ cerrarSesion.addEventListener("click", async () => {
 
 // COMPROBAR SI YA HAY UNA SESIÓN ACTIVA
 
+let detenerEscuchaProgreso = null;
 auth.onAuthStateChanged((usuario) => {
     if (usuario) {
         document.getElementById("acceso").hidden = true;
@@ -1676,5 +1690,27 @@ auth.onAuthStateChanged((usuario) => {
 
         document.getElementById("estadoSesion").textContent =
             "¡Bienvenido/a, " + usuario.displayName + "! ❤️";
+        // SINCRONIZAR EL PROGRESO EN TIEMPO REAL
+
+if (detenerEscuchaProgreso) {
+    detenerEscuchaProgreso();
+}
+
+detenerEscuchaProgreso = db.collection("PROGRESO")
+    .doc("GERSON")
+    .onSnapshot((documento) => {
+        if (documento.exists) {
+            const dias = documento.data().DIAS_ABIERTOS || [];
+
+            localStorage.setItem(
+                "diasAbiertos",
+                JSON.stringify(dias)
+            );
+
+            actualizarAvance();
+        }
+    }, (error) => {
+        console.error("Error al sincronizar el progreso:", error);
+    });
     }
 });
