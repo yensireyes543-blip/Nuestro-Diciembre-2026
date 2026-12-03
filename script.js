@@ -1,3 +1,17 @@
+// CONEXIÓN CON FIREBASE
+const firebaseConfig = {
+    apiKey: "AIzaSyBHcR5i77Yc7Oo1UWnFHC-Z40gt8e7Diw0",
+    authDomain: "nuestro-diciembre-2026.firebaseapp.com",
+    projectId: "nuestro-diciembre-2026",
+    storageBucket: "nuestro-diciembre-2026.firebasestorage.app",
+    messagingSenderId: "165182561106",
+    appId: "1:165182561106:web:4b6a262674b8b1422bf88b"
+};
+
+firebase.initializeApp(firebaseConfig);
+
+const db = firebase.firestore();
+const auth = firebase.auth();
 const botonAbrir = document.getElementById("abrirCalendario");
 const bienvenida = document.getElementById("bienvenida");
 const calendario = document.getElementById("calendario");
