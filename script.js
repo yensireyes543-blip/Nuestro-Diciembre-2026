@@ -1190,6 +1190,10 @@ function mostrarSorpresa(numero) {
     
     cargarInteracciones(numero);
     
+    mostrarComentarios(numero);
+    
+    mostrarBotonesReaccion(numero);
+    
     calendario.hidden = true;
     ventanaSorpresa.hidden = false;
 
@@ -1747,4 +1751,216 @@ function cargarInteracciones(numero) {
         console.error("Error al cargar interacciones:", error);
     });
 
+}
+function mostrarBotonesReaccion(numero) {
+
+    const reacciones = ["❤️", "🥰", "😍", "😂", "🥹"];
+
+    const usuario = auth.currentUser;
+
+    reaccionesSorpresa.innerHTML = "";
+
+    const reaccionRef = db
+        .collection("PROGRESO")
+        .doc("GERSON")
+        .collection("INTERACCIONES")
+        .doc("DIA_" + numero)
+        .collection("REACCIONES");
+
+    reaccionRef.get().then((consulta) => {
+
+        let reaccionSeleccionada = "";
+
+        if (usuario) {
+            const miReaccion = consulta.docs.find(
+                doc => doc.id === usuario.uid
+            );
+
+            if (miReaccion) {
+                reaccionSeleccionada = miReaccion.data().REACCION;
+            }
+        }
+
+        reacciones.forEach((emoji) => {
+
+            const boton = document.createElement("button");
+
+            boton.textContent = emoji;
+            boton.className = "boton-reaccion";
+            boton.type = "button";
+
+            if (emoji === reaccionSeleccionada) {
+                boton.classList.add("seleccionada");
+            }
+
+            boton.addEventListener("click", () => {
+                guardarReaccion(numero, emoji)
+    .then(() => mostrarBotonesReaccion(numero))
+    .catch(error => console.error(error));
+            });
+
+            reaccionesSorpresa.appendChild(boton);
+
+        });
+
+    }).catch((error) => {
+        console.error("Error al cargar reacciones:", error);
+    });
+}
+function guardarReaccion(numero, emoji) {
+
+    const usuario = auth.currentUser;
+
+    if (!db || !usuario) {
+        alert("Inicia sesión para reaccionar ❤️");
+        return Promise.reject("Usuario no autenticado");
+    }
+
+    const reaccionRef = db
+        .collection("PROGRESO")
+        .doc("GERSON")
+        .collection("INTERACCIONES")
+        .doc("DIA_" + numero)
+        .collection("REACCIONES")
+        .doc(usuario.uid);
+
+    return reaccionRef.set({
+        USUARIO: usuario.email,
+        REACCION: emoji,
+        FECHA: firebase.firestore.FieldValue.serverTimestamp()
+    }, { merge: true });
+}
+function guardarComentario(numero, comentario) {
+
+    if (!db || !comentario.trim()) return;
+
+    const diaRef = db
+        .collection("PROGRESO")
+        .doc("GERSON")
+        .collection("INTERACCIONES")
+        .doc("DIA_" + numero);
+
+    diaRef.collection("COMENTARIOS").add({
+        TEXTO: comentario.trim(),
+        FECHA: firebase.firestore.FieldValue.serverTimestamp()
+    })
+    .then(() => {
+        textoComentario.value = "";
+        console.log("Comentario guardado");
+    })
+    .catch((error) => {
+        console.error("Error al guardar comentario:", error);
+    });
+}
+
+enviarComentario.addEventListener("click", () => {
+    guardarComentario(
+        window.diaSorpresaActual,
+        textoComentario.value
+    );
+});
+function mostrarComentarios(numero) {
+
+    if (!db) return;
+
+    listaComentarios.innerHTML = "<p>Cargando comentarios...</p>";
+
+    const comentariosRef = db
+        .collection("PROGRESO")
+        .doc("GERSON")
+        .collection("INTERACCIONES")
+        .doc("DIA_" + numero)
+        .collection("COMENTARIOS");
+
+    comentariosRef.get()
+        .then((consulta) => {
+
+            listaComentarios.innerHTML = "";
+
+            if (consulta.empty) {
+                listaComentarios.textContent = "Todavía no hay comentarios ❤️";
+                return;
+            }
+
+            consulta.forEach((doc) => {
+
+                const datos = doc.data();
+                const comentario = document.createElement("div");
+
+                comentario.className = "comentario-dia";
+                comentario.textContent = datos.TEXTO;
+                
+                mostrarReaccionesComentario(numero, doc.id, comentario);
+                
+                listaComentarios.appendChild(comentario);
+
+            });
+
+        })
+        .catch((error) => {
+            console.error("Error al mostrar comentarios:", error);
+        });
+}
+function mostrarReaccionesComentario(numero, comentarioId, contenedor) {
+
+    const reacciones = ["❤️", "🥰", "😍", "😂", "🥹"];
+    const usuario = auth.currentUser;
+
+    if (!db || !usuario) return;
+
+    const reaccionesRef = db
+        .collection("PROGRESO")
+        .doc("GERSON")
+        .collection("INTERACCIONES")
+        .doc("DIA_" + numero)
+        .collection("COMENTARIOS")
+        .doc(comentarioId)
+        .collection("REACCIONES");
+
+    reaccionesRef.get().then((consulta) => {
+
+        let miReaccion = "";
+
+        const encontrada = consulta.docs.find(
+            doc => doc.id === usuario.uid
+        );
+
+        if (encontrada) {
+            miReaccion = encontrada.data().REACCION;
+        }
+
+        reacciones.forEach((emoji) => {
+
+            const boton = document.createElement("button");
+
+            boton.textContent = emoji;
+            boton.className = "boton-reaccion";
+            boton.type = "button";
+
+            if (emoji === miReaccion) {
+                boton.classList.add("seleccionada");
+            }
+
+            boton.addEventListener("click", () => {
+
+                reaccionesRef.doc(usuario.uid).set({
+                    USUARIO: usuario.email,
+                    REACCION: emoji,
+                    FECHA: firebase.firestore.FieldValue.serverTimestamp()
+                }, { merge: true })
+                .then(() => {
+                    contenedor.querySelectorAll("button").forEach(b => b.remove());
+                    mostrarReaccionesComentario(numero, comentarioId, contenedor);
+                })
+                .catch(error => console.error(error));
+
+            });
+
+            contenedor.appendChild(boton);
+
+        });
+
+    }).catch(error => {
+        console.error("Error al cargar reacciones del comentario:", error);
+    });
 }
