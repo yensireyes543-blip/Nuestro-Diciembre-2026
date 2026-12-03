@@ -3147,3 +3147,97 @@ filter: none;
         font-size: 12px;
     }
 }
+/* =================================
+   INTERACCIONES DE NUESTRO DICIEMBRE
+================================= */
+
+.panel-interacciones {
+    width: min(600px, 92%);
+    margin: 35px auto 25px;
+    padding: 25px 20px;
+    background: #fffaf2;
+    border: 1px solid #e8d8bd;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(80, 50, 30, 0.10);
+    text-align: center;
+}
+
+.panel-interacciones h3 {
+    color: #762d3d;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* BOTONES DE REACCIÓN */
+
+#reaccionesSorpresa {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.boton-reaccion {
+    border: 1px solid #e8d8bd;
+    background: #fff;
+    border-radius: 30px;
+    padding: 10px 16px;
+    font-size: 24px;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.boton-reaccion:hover {
+    transform: scale(1.12);
+    background: #f8eee5;
+}
+
+.boton-reaccion.seleccionada {
+    background: #f1dce0;
+    border: 2px solid #762d3d;
+}
+
+/* FORMULARIO DE COMENTARIOS */
+
+#formularioComentario textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 13px;
+    border: 1px solid #d8c5a7;
+    border-radius: 12px;
+    background: #fff;
+    font-family: inherit;
+    font-size: 15px;
+    resize: vertical;
+    box-sizing: border-box;
+}
+
+#enviarComentario {
+    margin-top: 12px;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 25px;
+    background: #762d3d;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* COMENTARIOS */
+
+#listaComentarios {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.comentario-dia {
+    background: #fff;
+    border-left: 3px solid #762d3d;
+    padding: 13px;
+    margin: 12px 0;
+    border-radius: 8px;
+    color: #59433d;
+    overflow-wrap: anywhere;
+}
