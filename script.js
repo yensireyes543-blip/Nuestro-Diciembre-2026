@@ -1183,8 +1183,13 @@ function mostrarSorpresa(numero) {
 
     tituloSorpresa.textContent = sorpresa.titulo;
 
-   contenidoSorpresa.innerHTML = sorpresa.html || sorpresa.texto;
+    contenidoSorpresa.innerHTML = sorpresa.html || sorpresa.texto;
 
+    // Identificar el día que está abierto
+    window.diaSorpresaActual = numero;
+    
+    cargarInteracciones(numero);
+    
     calendario.hidden = true;
     ventanaSorpresa.hidden = false;
 
@@ -1720,3 +1725,26 @@ const formularioComentario = document.getElementById("formularioComentario");
 const textoComentario = document.getElementById("textoComentario");
 const enviarComentario = document.getElementById("enviarComentario");
 const listaComentarios = document.getElementById("listaComentarios");
+function cargarInteracciones(numero) {
+
+    if (!db) return;
+
+    const diaRef = db
+        .collection("PROGRESO")
+        .doc("GERSON")
+        .collection("INTERACCIONES")
+        .doc("DIA_" + numero);
+
+    diaRef.get().then((doc) => {
+
+        if (doc.exists) {
+            console.log("Interacciones del día", numero, doc.data());
+        } else {
+            console.log("Este día todavía no tiene interacciones.");
+        }
+
+    }).catch((error) => {
+        console.error("Error al cargar interacciones:", error);
+    });
+
+}
