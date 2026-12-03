@@ -12,6 +12,9 @@ firebase.initializeApp(firebaseConfig);
 
 const db = firebase.firestore();
 const auth = firebase.auth();
+const btnGoogle = document.getElementById("btnGoogle");
+const estadoSesion = document.getElementById("estadoSesion");
+const cerrarSesion = document.getElementById("cerrarSesion");
 const botonAbrir = document.getElementById("abrirCalendario");
 const bienvenida = document.getElementById("bienvenida");
 const calendario = document.getElementById("calendario");
