@@ -1166,10 +1166,9 @@ Te quiero.`
 // ABRIR CALENDARIO
 botonAbrir.addEventListener("click", () => {
     bienvenida.hidden = true;
-    calendario.hidden = false;
+    document.getElementById("acceso").hidden = false;
     window.scrollTo({ top: 0, behavior: "smooth" });
 });
-
 // ABRIR UNA SORPRESA
 function mostrarSorpresa(numero) {
 
@@ -1638,3 +1637,44 @@ function actualizarAvance() {
 
 // Mostrar el progreso al cargar la página
 actualizarAvance();
+
+
+// INICIO DE SESIÓN CON GOOGLE
+
+btnGoogle.addEventListener("click", async () => {
+    try {
+        const proveedor = new firebase.auth.GoogleAuthProvider();
+        await auth.signInWithPopup(proveedor);
+    } catch (error) {
+        document.getElementById("estadoSesion").textContent =
+            "Error al iniciar sesión: " + error.message;
+    }
+});
+
+// CERRAR SESIÓN
+
+cerrarSesion.addEventListener("click", async () => {
+    try {
+        await auth.signOut();
+        calendario.hidden = true;
+        document.getElementById("acceso").hidden = true;
+        bienvenida.hidden = false;
+    } catch (error) {
+        document.getElementById("estadoSesion").textContent =
+            "Error al cerrar sesión.";
+    }
+});
+
+// COMPROBAR SI YA HAY UNA SESIÓN ACTIVA
+
+auth.onAuthStateChanged((usuario) => {
+    if (usuario) {
+        document.getElementById("acceso").hidden = true;
+        bienvenida.hidden = true;
+        calendario.hidden = false;
+        cerrarSesion.hidden = false;
+
+        document.getElementById("estadoSesion").textContent =
+            "¡Bienvenido/a, " + usuario.displayName + "! ❤️";
+    }
+});
