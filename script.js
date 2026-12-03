@@ -1714,3 +1714,9 @@ detenerEscuchaProgreso = db.collection("PROGRESO")
     });
     }
 });
+const panelInteracciones = document.getElementById("panelInteracciones");
+const reaccionesSorpresa = document.getElementById("reaccionesSorpresa");
+const formularioComentario = document.getElementById("formularioComentario");
+const textoComentario = document.getElementById("textoComentario");
+const enviarComentario = document.getElementById("enviarComentario");
+const listaComentarios = document.getElementById("listaComentarios");
